@@ -1,0 +1,14 @@
+Public measurement and target snapshot retrieved from:
+https://fiiocontrol.fiio.com/ucenter-api
+
+Snapshot date, counts and checksums: snapshot-manifest.json.
+Original per-record source, rig, product name, target label and compatibility
+metadata are preserved in the indexed compressed shards. Measurements are credited
+to their original source field (including the named measurement providers), not to
+the desktop application developer. No missing curve is replaced with synthetic data.
+
+The desktop application is developed by Rama Armytha (Rama-X2), GNU GPLv3:
+https://github.com/Rama-X2/fiio-control-desktop
+This is an unofficial desktop application. FiiO product names and device artwork
+belong to their respective owners. Public availability does not transfer ownership
+of third-party measurements or trademarks.
