@@ -1,0 +1,5 @@
+import { build } from 'esbuild';
+import { spawnSync } from 'node:child_process';
+await build({ stdin: { contents: `import { OfficialHttp } from './app/cloud/http'; import { PeqClient } from './app/cloud/peq'; import { AuthService } from './app/cloud/auth'; import { AuthVault } from './app/cloud/vault';
+async function run() { const http = new OfficialHttp(); const peq = new PeqClient(http); const result = await peq.request('official', { pageNumber: 1, pageSize: 1, totalRows: -1 }); console.log('Official encrypted PEQ response:', Array.isArray(result.records), 'records:', result.records?.length); const auth = new AuthService(http, new AuthVault('build/unused-vault', { available: async () => false })); const captcha = await auth.captcha(); console.log('Real server captcha received:', captcha.image.startsWith('data:image/')); } run().catch(e => { console.error(e.message); process.exitCode = 1; });`, resolveDir: process.cwd(), loader: 'ts' }, outfile: 'build/cloud-probe.cjs', bundle: true, platform: 'node', format: 'cjs' });
+const result = spawnSync(process.execPath, ['build/cloud-probe.cjs'], { stdio: 'inherit' }); process.exitCode = result.status ?? 1;

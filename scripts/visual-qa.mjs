@@ -1,0 +1,34 @@
+import { _electron as electron } from '@playwright/test';
+import { resolve } from 'node:path';
+import { mkdtemp } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const args = ['.', '--test-mode', '--no-physical-dac']; const env = { ...process.env, FIIO_TEST_DATA: await mkdtemp(resolve('build/qa/visual-profile-')) };
+const launch = () => electron.launch({ args, env });
+let app = await launch();
+try {
+  let page = await app.waitForEvent('window', { predicate: p => p.url().endsWith('index.html') });
+  await page.getByRole('heading', { name: 'Studio', exact: true }).waitFor();
+  const settings = await page.evaluate(async () => { const { state } = await window.desktop.invoke({ type: 'state' }); state.settings.locale = 'en'; state.settings.studio.theme = 'dark'; state.settings.followStudio = false; state.settings.quick.accent = '#6558dc'; state.settings.quick.theme = 'dark'; await window.desktop.invoke({ type: 'settings.save', value: state.settings }); return state.settings; });
+  await page.screenshot({ path: 'build/qa/studio-viewport-dark.png' });
+  await page.locator('nav').getByRole('button',{name:'Settings'}).click();
+  const studioAppearance = page.locator('section.panel').filter({ has: page.getByRole('heading',{name:'Studio appearance'}) });
+  await studioAppearance.getByRole('button',{name:'Light',exact:true}).click();
+  await studioAppearance.getByLabel('Custom accent').fill('#466e83');
+  await page.waitForFunction(async () => (await window.desktop.invoke({type:'state'})).state.settings.studio.accent === '#466e83');
+  settings.studio.theme = 'light'; settings.studio.accent = '#466e83';
+  await page.locator('nav').getByRole('button',{name:'Studio',exact:true}).click();
+  await page.locator('.shell.light').waitFor(); await page.screenshot({ path: 'build/qa/studio-viewport-light.png' });
+  await page.locator('nav').getByRole('button', { name: 'Devices' }).click(); await page.screenshot({ path: 'build/qa/devices-light.png' });
+  assert.equal(await page.locator('img').evaluateAll(images => images.filter(i => i.complete && i.naturalWidth === 0).length), 0);
+  await page.locator('nav').getByRole('button', { name: 'Auto-EQ' }).click(); await page.getByText('4544 Measurements / 4578 Targets').waitFor(); await page.screenshot({ path: 'build/qa/autoeq-light.png' });
+  const newWindow = app.waitForEvent('window'); await page.evaluate(() => window.desktop.invoke({ type: 'window.quick' })); const quick = await newWindow; await quick.locator('.shell.dark').waitFor();
+  assert.equal(await quick.locator('.shell').evaluate(e => getComputedStyle(e).getPropertyValue('--accent')), '#6558dc');
+  settings.locale = 'id'; await page.evaluate(settings => window.desktop.invoke({ type: 'settings.save', value: settings }), settings);
+  await page.getByRole('heading', { name: 'Auto-EQ', exact: true }).first().waitFor(); await page.screenshot({ path: 'build/qa/autoeq-indonesian.png' });
+  const ipc = await page.evaluate(async () => ({ node: typeof window.require, bad: await window.desktop.invoke({ type: 'unknown' }), keys: Object.keys(window.desktop) })); assert.equal(ipc.node, 'undefined'); assert.equal(ipc.bad.ok, false); assert.deepEqual(ipc.keys.sort(), ['invoke', 'subscribe', 'view']);
+  assert.equal(await page.locator('input').first().evaluate(e => getComputedStyle(e).userSelect), 'text'); assert.equal(await page.locator('nav button').first().evaluate(e => getComputedStyle(e).userSelect), 'none');
+  const shortcuts = await page.evaluate(() => window.desktop.invoke({ type: 'shortcuts.create' })); assert.equal(shortcuts.ok, true);
+  await app.close(); app = await launch(); page = await app.waitForEvent('window', { predicate: p => p.url().endsWith('index.html') }); await page.locator('.shell.light').waitFor();
+  const restarted = await page.evaluate(async () => (await window.desktop.invoke({ type: 'state' })).state); assert.equal(restarted.settings.studio.accent, '#466e83'); assert.equal(restarted.settings.locale, 'id'); assert.equal(restarted.settings.quick.theme, 'dark'); assert.equal(restarted.connection, 'absent');
+  console.log('PASS dark/light, independent accents, Indonesian, device images, full offline catalogue, restart settings, input selection, IPC and Windows shortcut');
+} finally { await app.close(); }

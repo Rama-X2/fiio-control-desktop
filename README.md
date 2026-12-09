@@ -1,196 +1,120 @@
-# FiiO Control Desktop (x64 & 32-bit)
+# FiiO Control Desktop v2.3.7 for Windows x64
 
-<p align="center">
-  <img src="assets/fiio_header_logo.png" alt="FiiO Born for Music" width="360" />
-</p>
+FiiO Control Desktop is an independent Windows app by Rama Armytha (Rama-X2) for editing parametric EQ, managing presets and controlling compatible FiiO and JadeAudio hardware. Use Studio for detailed edits or open Quick Control from the Windows system tray to switch profiles while listening.
 
-<p align="center">
-  <strong>Standalone Windows Desktop Application for FiiO & JadeAudio DACs / Amplifiers</strong><br>
-  <em>Automatic Connection • 100% Offline • Local Preset Management • Taskbar Quick Control Flyout</em>
-</p>
+## Download
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20x86%20(32--bit)-0078D6?style=flat&logo=windows" alt="Windows Platform" />
-  <img src="https://img.shields.io/badge/License-GPLv3-blue?style=flat" alt="GPLv3 License" />
-  <img src="https://img.shields.io/badge/Distribution-Portable%20%26%20Installer-success?style=flat" alt="Distribution" />
-  <img src="https://img.shields.io/badge/Offline-100%25%20Local-blueviolet?style=flat" alt="100% Offline" />
-  <img src="https://img.shields.io/badge/Developer-Rama--X2-ff4081?style=flat&logo=github" alt="Author Rama-X2" />
-</p>
+Choose a Windows x64 package from the [v2.3.7 release](https://github.com/Rama-X2/fiio-control-desktop/releases/tag/v2.3.7).
 
----
+| Edition | File | Getting started |
+| --- | --- | --- |
+| Installer | FiiO-Control-Setup-2.3.7-x64.exe | Run the installer and follow the prompts. |
+| Portable | FiiO-Control-Portable-2.3.7-win-x64.zip | Extract the entire ZIP to a writable folder, then launch the application from that folder. |
 
-## Overview
+## Using profiles on the JA11
 
-FiiO officially provides the FiiO Control application exclusively for mobile platforms (Android and iOS). For Windows and PC users, the only official option available is the browser-based web application (`fiiocontrol.fiio.com`). The web client introduces several practical limitations:
-1. **Internet Dependency**: An active internet connection is required to load the web interface and assets.
-2. **Repetitive Connection Prompts**: Users are required to click "Connect Device", select the USB/Serial port, and accept the browser WebHID permission prompt every time the page is accessed.
-3. **Restricted Storage**: Equalizer presets are confined to browser local storage and cannot be easily managed as native files on the Windows filesystem.
+Studio and Quick Control share five local EQ profiles, USER1 through USER5. Choose a saved profile to apply its settings to the connected JA11. The five profiles live on your PC. The JA11 receives the selected profile in its USER1 hardware slot. To check the current hardware settings, choose **Read EQ from DAC** in Studio.
 
-**FiiO Control Desktop** was created by [**Rama Armytha (Rama-X2)**](https://github.com/Rama-X2) to provide a seamless, standalone desktop solution for Windows. The application automatically connects to supported DACs upon launch without manual prompts, operates completely offline, manages presets directly on your local drive, and includes a **Quick Control Flyout in the Windows system tray** for instant audio tuning.
+You can edit presets and use the bundled Auto-EQ data offline. Browsing online presets and signing in require a connection to FiiO services. See the [release notes](docs/releases/v2.3.7.md) for this version.
 
----
+## Offline features
 
-## Key Features
+- Clean Vue 3 / TypeScript Studio and independent Quick Control flyout.
+- Local presets, favorites, persistence and recovery. Editing a factory preset saves a personal copy. You can remove the factory entry and keep your copy.
+- Parametric response chart, seven filter types and combined-response anti-clipping preamp.
+- Full official snapshot: **4,544 measurements and 4,578 targets**, retrieved 21 November 2026, with original source metadata and SHA-256 checksums.
+- Local constrained Auto-EQ optimizer in a worker, with RMS fitting error and safe preamp. No synthetic replacement for unavailable curves.
+- FiiO/canonical JSON, Equalizer APO, Peace, Wavelet GraphicEQ and Squiglink APO/response-data import/export. Sampled curves require a labeled approximate fit; unsupported directives fail explicitly.
+- English default and Bahasa Indonesia, light/dark themes, six accents and independent Studio/flyout wallpaper and blur.
+- Tray, customizable shortcuts, favorites 1-9, next/previous preset, EQ/global gain and success-only OSD.
 
-### 1. Instant Auto-Detect & Auto-Connect
-- Detects and connects to your FiiO or JadeAudio DAC automatically when the application opens, matching the convenience of the Android mobile app.
-- Built-in **USB Hotplug Listener**: if you disconnect and reconnect your DAC, the application automatically re-establishes the connection immediately.
+## Hardware status
 
-### 2. 100% Standalone & Offline
-- All application assets, JavaScript chunks, CSS stylesheets, parametric EQ biquad filter calculations, high-resolution device images, and logos are bundled locally.
-- Fully functional without any internet access.
+Startup and USB reconnection automatically read the current scene, preamp and five EQ bands on a supported JA11.
 
-### 3. Quick Control Flyout (Taskbar Tray Widget)
-- Dedicated system tray icon located in the Windows notification area (bottom-right corner).
-- **Left Click**: Toggles a sleek, floating Windows 11 Fluent dark flyout panel:
-  - Real-time device connection status and name display (e.g., `JadeAudio JA11`).
-  - 1-click sound preset switching (Harman Target, Bass Boost, FPS Footsteps, etc.).
-  - Quick EQ enable / bypass toggle.
-  - Global Gain slider (-12 dB to +12 dB).
-  - Direct shortcut to open the full FiiO Studio window.
-- **Right Click**: Traditional context menu for rapid profile selection, desktop shortcut creation, and Windows startup settings.
+Choose USER1 through USER5 in Studio, Devices or Quick Control. A connected JA11 immediately plays the selected profile through its physical USER1 slot. First use preserves the DAC's existing USER1 curve. Unused profiles 2 through 5 start flat at 0 dB. Valid Studio profile edits are saved on this PC automatically and can be heard live on a connected JA11. Use **Copy Studio EQ to** in Devices to copy a curve to another profile.
 
-### 4. Local Preset Storage & Management
-- Parametric EQ (PEQ) profiles are stored directly in the `presets/` directory in standard JSON format, fully compatible with official FiiO export and import specifications.
-- Create custom presets, import existing configurations, and export or share tuning profiles effortlessly.
+After reconnecting a DAC that identifies as a supported JA11, select your preset and choose **Apply to device**. Confirm **USER1**. Each explicit Apply sends all five bands in order and then the global gain, even when the stored values already match. The app reads back all six settings and the active slot. USB reconnection alone does not write a preset.
 
-### 5. Pre-loaded Audiophile & Gaming Profiles
-Includes 9 carefully calibrated sound profiles ready for immediate use:
-- **Harman In-Ear Target**: International acoustic target benchmark with controlled sub-bass and natural pinna gain.
-- **Bass Boost (+3dB & +6dB)**: Clean low-end elevation without muddying vocal clarity or midrange instruments.
-- **Gaming FPS Footsteps (CS2 / Valorant / Apex)**: Attenuates explosion rumble while amplifying critical footsteps (1.5 kHz - 3.5 kHz) and weapon reload cues.
-- **Gaming Cinematic & MOBA**: Expansive soundstage, atmospheric sub-bass, and crystal-clear voice communication.
-- **Vocal Clarity & Acoustic**: Brings lead vocals and acoustic guitars forward with enhanced intimacy.
-- **Treble Air & Micro-Details**: Expands top-end extension for instrument separation and cymbal sparkle.
-- **Rock & Metal Dynamic**: Punchy V-shaped tuning featuring authoritative drum kicks and energetic electric guitars.
-- **Flat Reference (Neutral)**: Pure 0 dB flat response for audio mastering and reference monitoring.
+The connected JadeAudio JA11 on firmware response `02 14` has passed physical USB discovery, firmware validation and five-band EQ/preamp reads on Windows. Choose **Read EQ from DAC** to open its current settings in Studio. Devices shows the active Vocal, Classic, Bass, USER1 or EQ Off (bypass) slot. Selecting a slot explicitly requests the device change and checks its readback. Studio sends changes to USER1 as you edit the master gain, five band gains, frequency, Q and filter type. Each write is checked against a fresh hardware read. The JA11 gain scale is -12 to +12 dB in 0.1 dB steps. Handpicked and Official preset cards offer Apply to device, with a USER1 confirmation before writing. Devices also opens the manufacturer's online controls in an isolated window for model-specific options. Closing it returns USB control to Studio. Native adapters for other models await hardware verification.
 
-### 6. Dual Architecture Support (x64 & 32-bit)
-- Provided in both 64-bit (x64) and 32-bit (ia32) binaries to ensure compatibility across modern Windows 11, Windows 10, and legacy Windows installations.
+The network indicator checks the public preset API on startup, on focus, periodically and after network changes. Click it to retry. Studio and Quick Control start with a crimson accent. Settings offers indigo, other swatches, and a custom color picker for each window.
 
----
+The explicit **Protocol simulator** exercises real HID framing, probing, serialized requests, writes/readback, errors and disconnect cancellation. Generic HID, K17/K19 serial and BT11 codecs have fixtures. Legacy USB/Bluetooth and model-specific settings remain unavailable until the Windows transport and descriptor/probe are proven. DAC mute/volume stay disabled where no verified capability exists; they do not change Windows volume. Firmware checking retrieves metadata and never flashes a device.
 
-## Supported Devices
+See [adapter status](docs/audit/ADAPTER_STATUS.md), [acceptance matrix](docs/audit/ACCEPTANCE.md) and [live progress](docs/audit/PROGRESS.md).
 
-Supports the full lineup of USB DACs, Bluetooth DACs, and DSP Dongles from FiiO and JadeAudio:
+## Public presets and device support
 
-| Category | Supported Models |
-|---|---|
-| **JadeAudio Series** | JadeAudio JA11, JadeAudio JIEZI, JadeAudio TRUSTBLU, JadeAudio JK13 |
-| **KA Series (Dongle DAC)** | FIIO KA17, FIIO KA15, FIIO KA13, FIIO KA1, FIIO KA2, FIIO KA3, FIIO KA5 |
-| **BTR Series (Bluetooth/USB)** | FIIO BTR17, FIIO BTR15, FIIO BTR13, FIIO BTR7, FIIO BTR5, FIIO BTR3K |
-| **Desktop K Series** | FIIO K19, FIIO K17, FIIO K15, FIIO K13 R2R, FIIO K9 Pro, FIIO K7 |
-| **In-Ear DSP & Others** | FIIO FP3, FIIO FX17, FIIO LS-TC2, FIIO Air Link, FIIO BT11, RETRO NANO, SNOWSKY Melody, SNOWSKY Tiny A/B |
+Handpicked searches public presets by name or author with or without a connected DAC. Cached results are labeled when offline. The status indicator verifies the public preset service using the same Windows proxy settings as search. Devices offers the latest catalogue firmware version, official firmware instructions or web updater, and the manufacturer's Windows driver download page. Firmware installation runs in the official tool under user control. Quick Control can open any local preset in Studio even without a DAC.
 
----
+## Desktop workspaces
 
-## Installation & Usage
+New Studio and Quick Control profiles open in a white theme with a crimson accent. Saved appearance preferences carry forward. Studio groups the editor into banks of five bands. Use the arrows next to Band controls or select a numbered point on the graph to reach another bank. Long views scroll with the mouse wheel, touchpad or keyboard inside the window.
 
-The application is distributed in two formats: **Official Setup Installer** and **Portable Edition**.
+Studio opens the attached JA11 curve automatically on a fresh editor. Drag numbered points to adjust frequency and gain, use the master fader for preamp, or revert to the profile you opened. Preset Library includes the nine original v1 factory profiles alongside the existing presets. Handpicked and Official support browsing, search, response previews, local downloads and cached pages.
 
-### Option 1: Official Setup Installer (Recommended)
-1. Download the installer for your system architecture from the [Releases](https://github.com/Rama-X2/fiio-control-desktop/releases) page:
-   - `FiiO Control-Setup-1.0.0-x64.exe` (Windows 64-bit)
-   - `FiiO Control-Setup-1.0.0-ia32.exe` (Windows 32-bit)
-2. Run the executable and follow the standard setup wizard.
-3. Shortcuts are automatically added to the Desktop and Start Menu, allowing quick access via Windows Search.
-4. Includes a clean uninstaller accessible through Windows Settings and Control Panel.
+In Quick Control, choose **Add preset** to name a copy of the Studio EQ or start with a flat five-band EQ. Open the preset name to browse your library. Personal presets have a **Delete** action with confirmation. Factory presets have **Hide** and can be restored under **Hidden**. Use **Clear list** to hide every current entry from Quick Control in one step. **Hidden** lets you bring back individual entries, and **Restore all** brings back the whole list. In Studio, **My presets only** filters the view. To remove a factory preset from both windows, use **Remove from library** in Studio or **Delete** beside it in Quick Control. Studio also offers **Remove all factory presets** and **Restore factory presets**. These choices persist on this PC and do not write to the DAC.
 
-### Option 2: Portable Edition (Zero-Install)
-1. Download the portable zip archive corresponding to your system architecture:
-   - `FiiO-Control-Portable-v1.0.0-win-x64.zip` (Windows 64-bit)
-   - `FiiO-Control-Portable-v1.0.0-win-ia32.zip` (Windows 32-bit)
-2. Extract the archive into any folder (e.g., Program Files, Desktop, or a USB flash drive).
-3. Run `FiiO-Control-x64.exe` (or `FiiO-Control-ia32.exe`).
-4. On first launch, the portable version can also generate Desktop and Start Menu shortcuts automatically, or on-demand via the tray icon menu.
+In **Settings**, use **Clear wallpaper** under the appearance you want to change. Quick Control follows Studio by default. Turn off **Use Studio appearance** to set or clear its own background.
 
----
+Quick Control shows the five JA11 scenes, EQ switch and preamp. Open the preset picker to search compatible presets and preview the filter response. Choose **Apply to USER1** and confirm to write the preset. The flyout displays the applied preset after readback.
 
-## Development & Building from Source
+In Auto-EQ, select a measurement and target from the offline catalogue or import frequency/level pairs from CSV, TSV or TXT. Adjust shelf frequency, gain and Q, tilt, smoothing, treble multiplier, maximum slope and transition frequencies. Choose **Fit locally** to compare the measurement, shaped target, filter response and predicted equalized response. **Read EQ from DAC** adds the current JA11 filter response. Edit individual fitted bands, save the result to the library, open it in Studio or apply a compatible result to the connected device.
 
-Prerequisites: **Node.js** (version 18 or later) and **Git**.
+## Account and cloud
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/Rama-X2/fiio-control-desktop.git
-cd fiio-control-desktop
+Local work needs no account. Optional login uses the actual FiiO client grant, server captcha, password/mobile grant and encrypted user-info endpoint. No fake captcha, SMS token or offline login token is generated.
 
-# 2. Install dependencies
-npm install
+Tokens stay in the main process, encrypted by Windows DPAPI through Electron safeStorage. Passwords are not persisted. Expired sessions preserve local presets. Account caches are isolated. Uncertain cloud mutations remain in the outbox for reconciliation rather than automatic retry. A real-account login and disposable cloud mutation test remain required for live acceptance.
 
-# 3. Start development mode
-npm start
+## Sharing the app
 
-# 4. Build portable packages (.zip)
-npm run build:portable-x64   # 64-bit portable
-npm run build:portable-ia32  # 32-bit portable
-npm run build:portable-all   # Both architectures
+Share the original release ZIP or installer. A used portable folder can contain presets, wallpapers, cloud cache and an encrypted login session under `data`. Keep that folder private. Windows protects the saved session with DPAPI under your Windows account. Use **Sign out** when sharing the same Windows login.
 
-# 5. Build official setup installers (.exe)
-npm run build:installer-x64  # 64-bit installer
-npm run build:installer-ia32 # 32-bit installer
-npm run build:installer-all  # Both architectures
+## Portable and installer
+
+For 64-bit Windows on Intel or AMD, download the x64 installer or portable ZIP. Both packages run the 64-bit app. The portable ZIP includes the same offline Auto-EQ catalogue as the installer.
+
+- Portable: extract the entire ZIP and run `FiiO Control.exe`. The `portable.json` marker selects adjacent `data`; read-only folders fall back to Windows user data, shown in Settings.
+- NSIS: per-user install, selectable directory, Desktop and Start menu shortcuts. User data survives uninstall. Startup is opt-in.
+- Closing Studio hides it to the tray. Choose **Exit** from the tray to quit.
+- Quick Control and Studio share the current EQ. Select a local profile to switch immediately, or preview a library preset and choose Apply. An animated USB notification shows when a verified JA11 connects or disconnects.
+- Quick Control follows the Studio appearance by default. Turn off **Use Studio appearance** in Settings to use its separate theme, wallpaper and accent.
+- Close Quick Control with the upper-right **Close** button, **Esc**, or a second click on its tray icon. Inside a dialog, **Esc** dismisses the dialog first.
+- Installers are unsigned unless the distributor supplies a signing certificate. Checksums identify artifacts; they are not publisher signatures.
+
+Default `Control+Alt` shortcuts: `1`-`9` favorites, Left/Right previous/next, `E` EQ, Up/Down global gain, `Q` Quick Control, `S` Studio. Mute/volume remain capability-gated. Conflicts appear in Settings. Exclusive-mode game behavior requires an interactive test.
+
+## Build and verification
+
+Use Node.js 24 on Windows. Dependencies are exact-pinned in package-lock.json.
+
+```powershell
+npm ci
+node node_modules/electron/install.js
+npm run typecheck
+npm test
+npm run build
+npm run test:smoke
+npm run test:visual
+npm run build:all
+node scripts/verify-release.mjs
 ```
 
-Binary outputs are generated in the `dist/` folder, and setup installers are placed in `dist/installers/`.
+Restricted environments can set `npm_config_cache` and `electron_config_cache` to writable paths under `build`. Packaging uses a workspace builder cache, verifies official runtime SHA-256 and PE machine types, and creates the Windows x64 portable ZIP and NSIS installer from one staging manifest. Outputs and hashes are in `dist/release-manifest.json` and `dist/SHA256SUMS.txt`. Publishing and signing are not automatic.
 
----
+Snapshot maintenance requires Python 3 and `requests`:
 
-## Project Structure
-
-```text
-fiio-control-desktop/
-├── .github/
-│   └── workflows/release.yml   # GitHub Actions workflow for automated multi-arch builds
-├── assets/                     # Application icons, logos, and product graphics
-│   ├── app_icon.ico
-│   ├── app_icon.png
-│   ├── fiio_header_logo.png
-│   └── fiio_logo.svg
-├── presets/                    # Pre-tuned PEQ sound profiles (.json)
-│   ├── harman_target.json
-│   ├── bass_boost_plus_3db.json
-│   ├── bass_boost_plus_6db.json
-│   ├── gaming_fps_footsteps.json
-│   ├── gaming_cinematic_moba.json
-│   ├── vocal_clarity.json
-│   ├── treble_air_sparkle.json
-│   ├── rock_dynamic.json
-│   └── flat_reference.json
-├── src/
-│   ├── main.js                 # Electron main process (auto-connect, tray, windows)
-│   ├── preload.js              # Secure IPC bridge
-│   ├── auto_connect.js         # Injected auto-detection and hotplug engine
-│   ├── local_server.js         # Embedded loopback server for offline assets and presets
-│   ├── quick_control.html      # Taskbar tray flyout markup
-│   ├── quick_control.css       # Taskbar tray flyout stylesheet
-│   └── quick_control.js        # Taskbar tray flyout controller
-├── web_offline/                # Bundled offline FiiO Control SPA (HTML, JS, CSS, PNG)
-├── scripts/
-│   ├── build-portable-x64.js   # 64-bit portable build script
-│   ├── build-portable-ia32.js  # 32-bit portable build script
-│   └── build-all.js            # Master multi-arch build script
-├── package.json
-├── LICENSE
-├── .gitignore
-└── README.md
+```powershell
+python scripts/snapshot-curves.py
+node scripts/pack-curves.mjs
 ```
 
----
+Downloads resume from validated details. Packing rejects missing/mismatched records. Runtime loads selected compressed shards to bound memory use. `scripts/optimizer-reference.py` captures an official server comparison fixture.
 
-## License
+## Architecture and attribution
 
-This project is licensed under the terms of the [GNU General Public License v3.0 (GPLv3)](LICENSE).
+`app/domain` contains schemas/DSP/formats; `app/hardware` owns pure codecs, sessions and simulator; `app/cloud` separates official clients; `app/desktop` owns persistence/commands/windows/validated IPC; `app/ui` contains clean Vue source. Every renderer retains sandbox, context isolation and web security with Node integration disabled. No privileged remote HTML or generic HTTP proxy is loaded.
 
-Developer: **Rama Armytha (Rama-X2)**  
-- GitHub Profile: [https://github.com/Rama-X2](https://github.com/Rama-X2)  
-- Repository: [https://github.com/Rama-X2/fiio-control-desktop](https://github.com/Rama-X2/fiio-control-desktop)
-
----
-
-## Legal Disclaimer & Trademark Notice
-
-1. **Project Status**: This software is an independent, third-party community utility. This project is **NOT affiliated with, endorsed by, sponsored by, or officially associated with Guangzhou FiiO Electronics Technology Co., Ltd.**
-2. **Trademarks**: "FiiO", "JadeAudio", and associated logos or product names are the registered trademarks of Guangzhou FiiO Electronics Technology Co., Ltd. The use of these trademarks within this project is strictly for the purpose of nominative fair use to identify hardware compatibility.
-3. **Source Code**: The desktop integration bridge, embedded local server, automated WebHID permission handlers, Quick Control tray panel, and packaging scripts in this repository are distributed under the open-source GNU General Public License v3.0 (GPLv3).
-
+Legacy source remains on `backup/legacy-local-9a6b421`. Packages exclude legacy web code, APK, decompiler output, account data and audit tools. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
