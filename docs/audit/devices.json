@@ -1,0 +1,492 @@
+{
+  "androidCatalog": [
+    {
+      "field": "f12121y0",
+      "models": [
+        "FiiO BTR3",
+        "FiiO BTR3K",
+        "FiiO BTR5",
+        "FiiO BTR5 2021",
+        "FiiO BTR7",
+        "FiiO BTR15",
+        "FiiO LC-BT1",
+        "FiiO LC-BT2",
+        "FiiO UTWS3",
+        "FiiO UTWS5",
+        "FIIO BTR13",
+        "FIIO UTWS5 2025",
+        "FIIO BT11",
+        "FIIO BTR17",
+        "FIIO RETRO NANO",
+        "FIIO Air Link"
+      ],
+      "source": "jadx/sources/hg/f.java"
+    },
+    {
+      "field": "f12122z0",
+      "models": [
+        "FiiO K19",
+        "FiiO K9",
+        "FiiO K9 AKM",
+        "FiiO K9 Pro",
+        "FiiO K9 Pro ESS",
+        "FiiO K7",
+        "FiiO BTA30",
+        "FiiO BTA30 Pro",
+        "FiiO BR13",
+        "FiiO Q5",
+        "FiiO Q5s",
+        "FiiO Q5s-TC",
+        "FiiO Q7",
+        "FiiO Q15",
+        "FiiO KA1",
+        "FiiO KA2",
+        "FiiO KA3",
+        "FiiO Q11",
+        "FiiO KA5",
+        "FiiO KA13",
+        "FIIO KA11",
+        "FIIO KA17",
+        "JadeAudio JA11",
+        "FIIO KA15",
+        "FIIO FP3",
+        "FIIO FX17",
+        "FIIO QX13",
+        "JadeAudio JIEZI",
+        "FIIO DSP Audio",
+        "SNOWSKY MELODY",
+        "SNOWSKY TINY A",
+        "SNOWSKY TINY B",
+        "FiiO K13 R2R",
+        "FiiO BR15 R2R"
+      ],
+      "source": "jadx/sources/hg/f.java"
+    },
+    {
+      "field": "A0",
+      "models": [
+        "FiiO EH3 NC",
+        "FiiO FW5",
+        "FiiO FW3",
+        "FiiO SP3 BT",
+        "FIIO SA1",
+        "FIIO SP5",
+        "FIIO EH11",
+        "FIIO EH13"
+      ],
+      "source": "jadx/sources/hg/f.java"
+    }
+  ],
+  "webEnumeration": [
+    {
+      "key": "FIIO_BTR13",
+      "name": "FIIO BTR13",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_BTR15",
+      "name": "FIIO BTR15",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_KA17",
+      "name": "FIIO KA17",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "JADEAUDIO_JA11",
+      "name": "JadeAudio JA11",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_KA15",
+      "name": "FIIO KA15",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_BTR17",
+      "name": "FIIO BTR17",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_BTR19",
+      "name": "FIIO BTR19",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_BTR25",
+      "name": "FIIO BTR25",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_GAME_ENGINE",
+      "name": "FIIO GAME ENGINE",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_FP3",
+      "name": "FIIO FP3",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_FX17",
+      "name": "FIIO FX17",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_FX25",
+      "name": "FIIO FX25",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_QX13",
+      "name": "FIIO QX13",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "SNOWSKY_MELODY",
+      "name": "SNOWSKY Melody",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "SNOWSKY_MAGE",
+      "name": "SNOWSKY MAGE",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "JADEAUDIO_JIEZI",
+      "name": "JadeAudio JIEZI",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "JADEAUDIO_TRUSTBLU",
+      "name": "JadeAudio Trustblu",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_K17",
+      "name": "FIIO K17",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_K17_R2R",
+      "name": "FIIO K17 R2R",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_K15",
+      "name": "FIIO K15",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_K19",
+      "name": "FIIO K19",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "RETRO_NANO",
+      "name": "RETRO NANO",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_K13_R2R",
+      "name": "FIIO K13 R2R",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "SNOWSKY_TINY_A",
+      "name": "SNOWSKY TINY A",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "SNOWSKY_TINY_B",
+      "name": "SNOWSKY TINY B",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_BT11",
+      "name": "FIIO BT11",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_AIR_LINK",
+      "name": "FIIO Air Link",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_BR15_R2R",
+      "name": "FIIO BR15 R2R",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_FG3",
+      "name": "FIIO FG3",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_JD1_GAMING",
+      "name": "FIIO JD1 GAMING",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_K13",
+      "name": "FIIO K13",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_KG13",
+      "name": "FIIO KG13",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "JadeAudio_JK13",
+      "name": "JadeAudio JK13",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_LS_TC2",
+      "name": "FIIO LS-TC2",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "OAK_NANO",
+      "name": "OAK NANO",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_QX11",
+      "name": "FIIO QX11",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "FIIO_AIR_AMP",
+      "name": "FIIO AIR AMP",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "UNKNOWN",
+      "name": "UNKNOWN",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "USB20",
+      "name": "USB20",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    },
+    {
+      "key": "CDC_HID_CF",
+      "name": "CDC HID FS 2.0",
+      "vid": null,
+      "pid": null,
+      "usagePage": null,
+      "usage": null,
+      "verifiedOnHardware": false
+    }
+  ],
+  "webDiscoveryFilters": [
+    {
+      "vendorId": 10610,
+      "vendorIdHex": "0x2972",
+      "scope": "discovery-filter-only; not a verified per-model identity"
+    },
+    {
+      "vendorId": 13058,
+      "productId": 15296,
+      "vendorIdHex": "0x3302",
+      "productIdHex": "0x3BC0",
+      "scope": "discovery-filter-only; not a verified per-model identity"
+    },
+    {
+      "vendorId": 13058,
+      "productId": 15297,
+      "vendorIdHex": "0x3302",
+      "productIdHex": "0x3BC1",
+      "scope": "discovery-filter-only; not a verified per-model identity"
+    },
+    {
+      "vendorId": 13058,
+      "productId": 15298,
+      "vendorIdHex": "0x3302",
+      "productIdHex": "0x3BC2",
+      "scope": "discovery-filter-only; not a verified per-model identity"
+    },
+    {
+      "vendorId": 2578,
+      "productId": 16391,
+      "vendorIdHex": "0x0A12",
+      "productIdHex": "0x4007",
+      "scope": "discovery-filter-only; not a verified per-model identity"
+    },
+    {
+      "vendorId": 1638,
+      "productId": 2184,
+      "vendorIdHex": "0x0666",
+      "productIdHex": "0x0888",
+      "scope": "discovery-filter-only; not a verified per-model identity"
+    },
+    {
+      "vendorId": 12722,
+      "productId": 65528,
+      "vendorIdHex": "0x31B2",
+      "productIdHex": "0xFFF8",
+      "scope": "discovery-filter-only; not a verified per-model identity"
+    }
+  ],
+  "warning": "Catalog entries, deviceType integers and report IDs are not USB PIDs. Null means not established by this audit."
+}

@@ -1,0 +1,24 @@
+{
+  "source": "portable/web_offline/static/js/index-B2F-4JxN.js",
+  "status": "static code-derived fixtures; not hardware captures",
+  "crc": {
+    "width": 8,
+    "reflectedPolynomial": "0x8C",
+    "initial": 0,
+    "xorOut": 0,
+    "check123456789": "0xA1",
+    "matchedReferenceTableEntries": 256
+  },
+  "hidExamples": {
+    "getEqSwitchSequence0": "BB 0B 00 00 1A 00 84 EE",
+    "getBand0Sequence0": "BB 0B 00 00 15 01 00 76 EE",
+    "getFirmwareSequence0": "BB 0B 00 00 0B 00 AC EE",
+    "setGlobalGainMinus3Sequence0": "AA 0A 00 00 17 02 FF E2 38 EE",
+    "setBand0Peak1000HzPlus3dBQ1Sequence0": "AA 0A 00 00 15 08 00 00 1E 03 E8 00 64 00 EF EE"
+  },
+  "serialExamples": {
+    "connect": "FC FA 06 00 A7 00 30 11 00 1E",
+    "keepalive": "FC FA 06 00 A7 00 30 66 00 C3",
+    "disconnect": "FC FA 06 00 A7 00 30 AA 00 87"
+  }
+}

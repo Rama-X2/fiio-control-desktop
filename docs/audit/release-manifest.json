@@ -1,0 +1,22 @@
+{
+  "version": "2.3.7",
+  "builtAt": "2026-12-05T08:58:45.151Z",
+  "artifacts": [
+    {
+      "file": "FiiO-Control-Portable-2.3.7-win-x64.zip",
+      "arch": "x64",
+      "bytes": 151965044,
+      "sha256": "c4433fde4a621e0677cb8a5ebb7075d997ad9008b94abe8a4e32f0fb9ed74c62",
+      "electron": "43.8.12",
+      "runtimeSha256": "5af2194e6b86fcad6d9f66d0a9c2158fecceaf1bd9518f43e68bd629dd3f6b9d"
+    },
+    {
+      "file": "FiiO-Control-Setup-2.3.7-x64.exe",
+      "arch": "x64",
+      "bytes": 112199176,
+      "sha256": "5e5f870acc10203808aae08d4544c01db764cb3772dd081198a2c075b862d93f",
+      "electron": "43.8.12",
+      "runtimeSha256": "5af2194e6b86fcad6d9f66d0a9c2158fecceaf1bd9518f43e68bd629dd3f6b9d"
+    }
+  ]
+}

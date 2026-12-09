@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "builtAt": "2026-11-21T18:22:06.796Z",
+  "artifacts": [
+    {
+      "file": "FiiO-Control-Portable-2.0.0-win-x64.zip",
+      "arch": "x64",
+      "bytes": 174106444,
+      "sha256": "4ce035f1b2c0d9209558e055b57c2f11069583b0e3a18f1e2a4b7498f6c3cb6e",
+      "electron": "43.8.12",
+      "runtimeSha256": "5af2194e6b86fcad6d9f66d0a9c2158fecceaf1bd9518f43e68bd629dd3f6b9d"
+    },
+    {
+      "file": "FiiO-Control-Setup-2.0.0-x64.exe",
+      "arch": "x64",
+      "bytes": 130375007,
+      "sha256": "391f781ab0fece27b83a56ca1fa3d7473c8a5520f39e48bd16311bb6c0991218",
+      "electron": "43.8.12",
+      "runtimeSha256": "5af2194e6b86fcad6d9f66d0a9c2158fecceaf1bd9518f43e68bd629dd3f6b9d"
+    },
+    {
+      "file": "FiiO-Control-Portable-2.0.0-win-ia32.zip",
+      "arch": "ia32",
+      "bytes": 154658543,
+      "sha256": "3aff8488a16f6a465538aee9d787efa3df17fe843b53760bca75e68c9f57ea85",
+      "electron": "43.8.12",
+      "runtimeSha256": "e25dbd7102c2df6e100427822083e181dd67aea7a8de02249bc8dc18ddbf4e45"
+    },
+    {
+      "file": "FiiO-Control-Setup-2.0.0-ia32.exe",
+      "arch": "ia32",
+      "bytes": 118129628,
+      "sha256": "31e40ec761f7fe52d4c57a061f4a5c4eb20e2dd6e660bcc74c9a7e4b6ab749c5",
+      "electron": "43.8.12",
+      "runtimeSha256": "e25dbd7102c2df6e100427822083e181dd67aea7a8de02249bc8dc18ddbf4e45"
+    }
+  ]
+}

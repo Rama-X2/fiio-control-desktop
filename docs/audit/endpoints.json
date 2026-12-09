@@ -1,0 +1,1410 @@
+{
+  "apkCandidates": [
+    {
+      "source": "classes.dex",
+      "offset": "0x55e76b",
+      "value": "http://fiio-bluetooth.fiio.net/AIRCLIP_LITE/AIRCLIP_LITE.fot",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e7a9",
+      "value": "http://fiio-bluetooth.fiio.net/AIRCLIP_LITE/AIRCLIP_LITE_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e7ec",
+      "value": "http://fiio-bluetooth.fiio.net/AIRCLIP_LITE/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e825",
+      "value": "http://fiio-bluetooth.fiio.net/ANYTIME_MINI/ANYTIME_MINI.ufw",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e863",
+      "value": "http://fiio-bluetooth.fiio.net/ANYTIME_MINI/ANYTIME_MINI_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e8a6",
+      "value": "http://fiio-bluetooth.fiio.net/ANYTIME_MINI/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e8df",
+      "value": "http://fiio-bluetooth.fiio.net/BR13/BR13.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e90d",
+      "value": "http://fiio-bluetooth.fiio.net/BR13/BR13_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e940",
+      "value": "http://fiio-bluetooth.fiio.net/BR13/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e971",
+      "value": "http://fiio-bluetooth.fiio.net/BR15_R2R/BR15_R2R.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e9a7",
+      "value": "http://fiio-bluetooth.fiio.net/BR15_R2R/BR15_R2R_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55e9e2",
+      "value": "http://fiio-bluetooth.fiio.net/BR15_R2R/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ea17",
+      "value": "http://fiio-bluetooth.fiio.net/BT11/BT11_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ea4a",
+      "value": "http://fiio-bluetooth.fiio.net/BT11/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ea7b",
+      "value": "http://fiio-bluetooth.fiio.net/BT11Pro/AIR_LINK.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55eab0",
+      "value": "http://fiio-bluetooth.fiio.net/BT11Pro/AIR_LINK_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55eaea",
+      "value": "http://fiio-bluetooth.fiio.net/BT11Pro/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55eb1e",
+      "value": "http://fiio-bluetooth.fiio.net/BTR11/BTR11.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55eb4e",
+      "value": "http://fiio-bluetooth.fiio.net/BTR11/BTR11_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55eb83",
+      "value": "http://fiio-bluetooth.fiio.net/BTR11/BTR11_ota_log_en.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ebbe",
+      "value": "http://fiio-bluetooth.fiio.net/BTR13/BTR13.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ebee",
+      "value": "http://fiio-bluetooth.fiio.net/BTR13/BTR13_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ec23",
+      "value": "http://fiio-bluetooth.fiio.net/BTR13/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ec55",
+      "value": "http://fiio-bluetooth.fiio.net/BTR15/BTR15.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ec85",
+      "value": "http://fiio-bluetooth.fiio.net/BTR15/BTR15_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ecba",
+      "value": "http://fiio-bluetooth.fiio.net/BTR15/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ecec",
+      "value": "http://fiio-bluetooth.fiio.net/BTR17/BTR17.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ed1c",
+      "value": "http://fiio-bluetooth.fiio.net/BTR17/BTR17_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ed51",
+      "value": "http://fiio-bluetooth.fiio.net/BTR17/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ed83",
+      "value": "http://fiio-bluetooth.fiio.net/BTR7/BTR7.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55edb1",
+      "value": "http://fiio-bluetooth.fiio.net/BTR7/BTR7_guide_cn_android.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55edf0",
+      "value": "http://fiio-bluetooth.fiio.net/BTR7/BTR7_guide_en_android.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ee2f",
+      "value": "http://fiio-bluetooth.fiio.net/BTR7/btr7_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ee62",
+      "value": "http://fiio-bluetooth.fiio.net/BTR7/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ee93",
+      "value": "http://fiio-bluetooth.fiio.net/DSP/DSP.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55eebf",
+      "value": "http://fiio-bluetooth.fiio.net/DSP/DSP_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55eef0",
+      "value": "http://fiio-bluetooth.fiio.net/DSP/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ef20",
+      "value": "http://fiio-bluetooth.fiio.net/EH13/EH13.fot",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ef4e",
+      "value": "http://fiio-bluetooth.fiio.net/EH13/EH13_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ef81",
+      "value": "http://fiio-bluetooth.fiio.net/EH13/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55efb2",
+      "value": "http://fiio-bluetooth.fiio.net/FP3/FP3_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55efe3",
+      "value": "http://fiio-bluetooth.fiio.net/FP3/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f013",
+      "value": "http://fiio-bluetooth.fiio.net/FW3/FW3.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f03f",
+      "value": "http://fiio-bluetooth.fiio.net/FW3/fw3_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f070",
+      "value": "http://fiio-bluetooth.fiio.net/FW3/fw3_upgrade_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f0a7",
+      "value": "http://fiio-bluetooth.fiio.net/FW3/fw3_upgrade_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f0de",
+      "value": "http://fiio-bluetooth.fiio.net/FW3/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f10e",
+      "value": "http://fiio-bluetooth.fiio.net/FW5/FW5.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f13a",
+      "value": "http://fiio-bluetooth.fiio.net/FW5/fw5_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f16b",
+      "value": "http://fiio-bluetooth.fiio.net/FW5/fw5_upgrade_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f1a2",
+      "value": "http://fiio-bluetooth.fiio.net/FW5/fw5_upgrade_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f1d9",
+      "value": "http://fiio-bluetooth.fiio.net/FW5/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f209",
+      "value": "http://fiio-bluetooth.fiio.net/FX17/FX17_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f23c",
+      "value": "http://fiio-bluetooth.fiio.net/FX17/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f26d",
+      "value": "http://fiio-bluetooth.fiio.net/JA11/JA11.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f29b",
+      "value": "http://fiio-bluetooth.fiio.net/JA11/JA11_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f2ce",
+      "value": "http://fiio-bluetooth.fiio.net/JA11/version_new.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f303",
+      "value": "http://fiio-bluetooth.fiio.net/JIEZI/JIEZI.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f333",
+      "value": "http://fiio-bluetooth.fiio.net/JIEZI/JIEZI_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f368",
+      "value": "http://fiio-bluetooth.fiio.net/JIEZI/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f39a",
+      "value": "http://fiio-bluetooth.fiio.net/K13_R2R/K13_R2R.fot",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f3ce",
+      "value": "http://fiio-bluetooth.fiio.net/K13_R2R/K13_R2R_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f407",
+      "value": "http://fiio-bluetooth.fiio.net/K13_R2R/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f43b",
+      "value": "http://fiio-bluetooth.fiio.net/K15/K15_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f46c",
+      "value": "http://fiio-bluetooth.fiio.net/K15/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f49c",
+      "value": "http://fiio-bluetooth.fiio.net/K19/K19.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f4c8",
+      "value": "http://fiio-bluetooth.fiio.net/K19/k19_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f4f9",
+      "value": "http://fiio-bluetooth.fiio.net/K19/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f529",
+      "value": "http://fiio-bluetooth.fiio.net/K9/K9.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f553",
+      "value": "http://fiio-bluetooth.fiio.net/K9/K9_upgrade_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f588",
+      "value": "http://fiio-bluetooth.fiio.net/K9/K9_upgrade_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f5bd",
+      "value": "http://fiio-bluetooth.fiio.net/K9/k9_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f5ec",
+      "value": "http://fiio-bluetooth.fiio.net/K9/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f61b",
+      "value": "http://fiio-bluetooth.fiio.net/K9Pro/K9Pro.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f64b",
+      "value": "http://fiio-bluetooth.fiio.net/K9Pro/k9pro_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f680",
+      "value": "http://fiio-bluetooth.fiio.net/K9Pro/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f6b2",
+      "value": "http://fiio-bluetooth.fiio.net/K9ProEss/K9ProEss.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f6e8",
+      "value": "http://fiio-bluetooth.fiio.net/K9ProEss/k9proess_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f723",
+      "value": "http://fiio-bluetooth.fiio.net/K9ProEss/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f758",
+      "value": "http://fiio-bluetooth.fiio.net/KA15/KA15.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f786",
+      "value": "http://fiio-bluetooth.fiio.net/KA15/KA15_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f7b9",
+      "value": "http://fiio-bluetooth.fiio.net/KA15/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f7ea",
+      "value": "http://fiio-bluetooth.fiio.net/MEMORY/MEMORY.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f81c",
+      "value": "http://fiio-bluetooth.fiio.net/MEMORY/MEMORY_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f853",
+      "value": "http://fiio-bluetooth.fiio.net/MEMORY/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f886",
+      "value": "http://fiio-bluetooth.fiio.net/NANO/NANO.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f8b4",
+      "value": "http://fiio-bluetooth.fiio.net/NANO/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f8e5",
+      "value": "http://fiio-bluetooth.fiio.net/Q15/Q15.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f911",
+      "value": "http://fiio-bluetooth.fiio.net/Q15/Q15_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f942",
+      "value": "http://fiio-bluetooth.fiio.net/Q15/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f972",
+      "value": "http://fiio-bluetooth.fiio.net/Q7/Q7.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f99c",
+      "value": "http://fiio-bluetooth.fiio.net/Q7/q7_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55f9cb",
+      "value": "http://fiio-bluetooth.fiio.net/Q7/q7_upgrade_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fa00",
+      "value": "http://fiio-bluetooth.fiio.net/Q7/q7_upgrade_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fa35",
+      "value": "http://fiio-bluetooth.fiio.net/Q7/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fa64",
+      "value": "http://fiio-bluetooth.fiio.net/SA1/SA1.fot",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fa90",
+      "value": "http://fiio-bluetooth.fiio.net/SA1/SA1_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fac1",
+      "value": "http://fiio-bluetooth.fiio.net/SA1/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55faf1",
+      "value": "http://fiio-bluetooth.fiio.net/SP3/SP3.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fb1d",
+      "value": "http://fiio-bluetooth.fiio.net/SP3/sp3_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fb4e",
+      "value": "http://fiio-bluetooth.fiio.net/SP3/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fb7e",
+      "value": "http://fiio-bluetooth.fiio.net/TINY/TINY_A_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fbb3",
+      "value": "http://fiio-bluetooth.fiio.net/TINY/TINY_B_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fbe8",
+      "value": "http://fiio-bluetooth.fiio.net/TINY/versionA.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fc1a",
+      "value": "http://fiio-bluetooth.fiio.net/TINY/versionB.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fc4c",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS17/UTWS17.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fc7e",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS17/UTWS17_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fcb5",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS17/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fce8",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS3/OTA_UTWS3.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fd1c",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS5/utws5_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fd4f",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS5/utws5_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fd82",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS5/utws5_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fdb7",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS5N/utws5N_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fdec",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS5N/utws5N_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fe21",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS5N/utws5N_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fe58",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/Q5sTC/OTA_Q5TC.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55fe9e",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/Q5sTC/Q5sTC_local_ch.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55feea",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/Q5sTC/Q5sTC_local_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ff36",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/Q5sTC/Q5sTC_online_ch.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ff83",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/Q5sTC/Q5sTC_online_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x55ffd0",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/Q5sTC/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560015",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS3/utws3_local_upgrade_ch.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560069",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS3/utws3_local_upgrade_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x5600bd",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS3/utws3_online_upgrade_ch.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560112",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS3/utws3_online_upgrade_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560167",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS3/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x5601ac",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS5/UTWS5.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x5601ef",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS5/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560234",
+      "value": "http://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS5N/UTWS5N.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560279",
+      "value": "http://fiio-firmware.fiio.net/FiiOControl.apk",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560400",
+      "value": "https://fiio-bluetooth.fiio.net/BT11/BT11.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x56042f",
+      "value": "https://fiio-bluetooth.fiio.net/K15/K15.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x56045c",
+      "value": "https://fiio-bluetooth.fiio.net/NANO/NANO_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560490",
+      "value": "https://fiio-bluetooth.fiio.net/TINY/TINYA.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x5604c0",
+      "value": "https://fiio-bluetooth.fiio.net/TINY/TINYB.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x5604f0",
+      "value": "https://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/FP3/FP3.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560530",
+      "value": "https://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/FX17/FX17.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x560572",
+      "value": "https://fiio-bluetooth.oss-cn-beijing.aliyuncs.com/UTWS5N/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes.dex",
+      "offset": "0x5605b9",
+      "value": "https://www.fiio.com/privacypolicy",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "classes2.dex",
+      "offset": "0x45410c",
+      "value": "set-cookie",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x48995",
+      "value": "http://fiio-bluetooth.fiio.net/K13_R2R/img_k13_r2r_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x4bfe2",
+      "value": "api/portal/captcha/email/register/validate",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x4d143",
+      "value": "api/portal/user/cancel/mobile/captcha",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x4fb36",
+      "value": "api/portal/captcha/pic",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x54a77",
+      "value": "api/portal/captcha/mobile/register",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x5a7f1",
+      "value": "api/portal/user/cancel/email/captcha/validate",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x5ba9b",
+      "value": "http://fiio-bluetooth.fiio.net/BT11Pro/bt11_pro_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x5e178",
+      "value": "http://fiio-bluetooth.fiio.net/SP5/sp5_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x68742",
+      "value": "api/portal/user/bind/email",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x6e5df",
+      "value": "api/portal/captcha/mobile/bind",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x70461",
+      "value": "get-peq-official-list",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x71162",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS17/UTWS17.bin",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x811c4",
+      "value": "http://fiio-bluetooth.fiio.net/BT11/bt11_guide.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x81f68",
+      "value": "get-latest-update-time",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x8b00e",
+      "value": "http://fiio-bluetooth.fiio.net/EH13/img_eh13_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x8fe6a",
+      "value": "http://fiio-bluetooth.fiio.net/ANYTIME_MINI/img_anytime_mini_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x9f747",
+      "value": "http://fiio-bluetooth.fiio.net/NANO/nano_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xab8f5",
+      "value": "http://fiio-bluetooth.fiio.net/SP5/sp5_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xaeced",
+      "value": "api/portal/user/user_info",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xafdc3",
+      "value": "search-peq",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xb1535",
+      "value": "https://usersystem.fiio.com:8055/",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xb2f0a",
+      "value": "oauth/token",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xc3932",
+      "value": "api/portal/register/email",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xc45c3",
+      "value": "api/portal/captcha/mobile/find_pwd",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xc55e5",
+      "value": "https://www.fiio.com/yhxy",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xc6907",
+      "value": "http://fiio-bluetooth.fiio.net/BTR15/btr15_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xc8be2",
+      "value": "http://fiio-bluetooth.fiio.net/BTR17/btr17_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xc9988",
+      "value": "get-peq-by-share-code",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xca065",
+      "value": "http://fiio-bluetooth.fiio.net/SP3/sp3_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xcf252",
+      "value": "http://fiio-bluetooth.fiio.net/K19/k19_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xd7e16",
+      "value": "https://www.fiio.jp/",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xdc3cf",
+      "value": "api/portal/user/cancel/mobile/captcha/validate",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xea0fe",
+      "value": "api/portal/captcha/email/find_pwd/validate",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xedbe3",
+      "value": "api/portal/user/change_password",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xf18bc",
+      "value": "http://fiio-bluetooth.fiio.net/BR15_R2R/img_br15_r2r_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xf318a",
+      "value": "api/portal/captcha/email/find_pwd",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xfc2b9",
+      "value": "set-peq-isshare",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0xfc47f",
+      "value": "http://fiio-bluetooth.fiio.net/BT11Pro/bt11_pro_guide_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x10567c",
+      "value": "api/portal/user/cancel",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x10bf9e",
+      "value": "http://fiio-bluetooth.fiio.net/SP3/sp3_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x10ed24",
+      "value": "api/portal/register/mobile",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x112ad0",
+      "value": "get-all-device",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x113903",
+      "value": "set-cookie",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1145c3",
+      "value": "http://fiio-bluetooth.fiio.net/BTR17/btr17_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1162ff",
+      "value": "api/portal/captcha/mobile/login",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x12124d",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS17/UTWS17_ota_log_",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x121bda",
+      "value": "http://fiio-bluetooth.fiio.net/BTR15/btr15_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x123bb3",
+      "value": "api/portal/captcha/email/bind",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x128f78",
+      "value": "http://fiio-bluetooth.fiio.net/ANYTIME_MINI/img_anytime_mini_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x12c05c",
+      "value": "http://fiio-bluetooth.fiio.net/BT11Pro/bt11_pro_guide_zh.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x12dd8d",
+      "value": "api/portal/upload/pic|",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x130291",
+      "value": "api/portal/user/cancel/email/captcha",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1334ab",
+      "value": "api/portal/captcha/mobile/register/validate",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1334e8",
+      "value": "api/portal/captcha/email/register",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1379b1",
+      "value": "http://www.fiio.com",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x13cd59",
+      "value": "http://fiio-bluetooth.fiio.net/BR15_R2R/img_br15_r2r_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x13f5fb",
+      "value": "http://fiio-bluetooth.fiio.net/EH13/img_eh13_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1458f7",
+      "value": "api/portal/captcha/mobile/find_pwd/validate",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x14a350",
+      "value": "add-peq",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1524f4",
+      "value": "http://fiio-bluetooth.fiio.net/K19/k19_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x156070",
+      "value": "http://fiio-bluetooth.fiio.net/K13_R2R/img_k13_r2r_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x15619c",
+      "value": "get-share-peq",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1573ea",
+      "value": "http://fiio-bluetooth.fiio.net/UTWS17/version.txt",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1579eb",
+      "value": "api/portal/register/find_password",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x159089",
+      "value": "https://www.fiio.com/privacypolicy",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x159d26",
+      "value": "api/portal/user/bind/mobile",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x15b2c0",
+      "value": "http://fiio-bluetooth.fiio.net/SA1/img_sa1_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x15b960",
+      "value": "https://usersystem.fiio.com/",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x15fb47",
+      "value": "http://fiio-bluetooth.fiio.net/BTR13/btr13_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x16186d",
+      "value": "get-peq",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1632a1",
+      "value": "http://fiio-bluetooth.fiio.net/BTR13/btr13_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x163a31",
+      "value": "http://fiio-bluetooth.fiio.net/SA1/img_sa1_guide_cn.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    },
+    {
+      "source": "lib_arm64-v8a_libapp.so",
+      "offset": "0x1699f8",
+      "value": "http://fiio-bluetooth.fiio.net/NANO/nano_guide_en.png",
+      "status": "static-string; method and request schema require call-site evidence"
+    }
+  ],
+  "webLiteralCalls": [
+    {
+      "source": "device-firmware-LeO02Jyq.js",
+      "charOffset": 10544,
+      "method": "GET",
+      "path": "/get-latest-firmware?"
+    },
+    {
+      "source": "device-firmware-LeO02Jyq.js",
+      "charOffset": 10622,
+      "method": "GET",
+      "path": "/get-firmware-list?"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 817772,
+      "method": "POST",
+      "path": "/get-peq"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 817837,
+      "method": "POST",
+      "path": "/update-peq"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 817906,
+      "method": "POST",
+      "path": "/get-share-peq"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 818028,
+      "method": "POST",
+      "path": "/delete-peq"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 818097,
+      "method": "POST",
+      "path": "/set-peq-isshare"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 818171,
+      "method": "POST",
+      "path": "/add-peq"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 818237,
+      "method": "POST",
+      "path": "/search-peq"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 818306,
+      "method": "POST",
+      "path": "/get-peq-official-list"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 818386,
+      "method": "POST",
+      "path": "/search-peq-official"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 858312,
+      "method": "POST",
+      "path": "/oauth/token"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 858521,
+      "method": "POST",
+      "path": "/api/portal/captcha/pic"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 858646,
+      "method": "POST",
+      "path": "/oauth/token"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 858922,
+      "method": "POST",
+      "path": "/oauth/token"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 859136,
+      "method": "POST",
+      "path": "/api/portal/captcha/mobile/login"
+    },
+    {
+      "source": "index-B2F-4JxN.js",
+      "charOffset": 859301,
+      "method": "GET",
+      "path": "/api/portal/user/user_info"
+    }
+  ],
+  "onlineReadOnlyProbes": [
+    {
+      "url": "https://fiiocontrol.fiio.com/",
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 534
+    },
+    {
+      "url": "https://fiiocontrol.fiio.com/ucenter-api/measurement/simple-list",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 384440,
+      "jsonType": "list",
+      "count": 4544
+    },
+    {
+      "url": "https://fiiocontrol.fiio.com/ucenter-api/target/simple-list",
+      "status": 200,
+      "contentType": "application/json",
+      "bytes": 423629,
+      "jsonType": "list",
+      "count": 4578
+    }
+  ]
+}

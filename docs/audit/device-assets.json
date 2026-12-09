@@ -1,0 +1,1595 @@
+[
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_br13.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_br13.png",
+    "auditCopy": "build/audit/device-assets/cfee85c2595e-img_adapter_br13.png",
+    "sha256": "cfee85c2595e9aa000e8ed0df505fb7fbb0e4262e5f1d8a7d86398c305c1877a",
+    "width": 192,
+    "height": 248,
+    "bytes": 18783
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_bt11.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_bt11.png",
+    "auditCopy": "build/audit/device-assets/493dbc1fc2b2-img_adapter_bt11.png",
+    "sha256": "493dbc1fc2b25d16412f95bf21bfed105f363ce86feb7e888198147f886bcf47",
+    "width": 280,
+    "height": 280,
+    "bytes": 26113
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_bta30.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_bta30.png",
+    "auditCopy": "build/audit/device-assets/d435d0b3cdfe-img_adapter_bta30.png",
+    "sha256": "d435d0b3cdfe218bb2b6692afc3a4c93b4f81beabe0633fb504e075290f3d9be",
+    "width": 226,
+    "height": 224,
+    "bytes": 22612
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_btr15.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_btr15.png",
+    "auditCopy": "build/audit/device-assets/ec6a6039af92-img_adapter_btr15.png",
+    "sha256": "ec6a6039af9204b38d3ab1375460cbb1366b7c2d4929fd45dc922f9e4f028ffd",
+    "width": 192,
+    "height": 248,
+    "bytes": 8813
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_btr3.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_btr3.png",
+    "auditCopy": "build/audit/device-assets/9451830623f8-img_adapter_btr3.png",
+    "sha256": "9451830623f8d23b012e4a1b25b022c93f165693d28fac572e1c67c96299e6b0",
+    "width": 129,
+    "height": 237,
+    "bytes": 10234
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_btr5.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_btr5.png",
+    "auditCopy": "build/audit/device-assets/4097ebb81098-img_adapter_btr5.png",
+    "sha256": "4097ebb810982a2a3ed25c4ca28652f0ad13b92a94dbe64fa944a536447c0836",
+    "width": 129,
+    "height": 237,
+    "bytes": 12781
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_btr7.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_btr7.png",
+    "auditCopy": "build/audit/device-assets/776124deb53c-img_adapter_btr7.png",
+    "sha256": "776124deb53cf79f69c48f462aed597fec881efa23b2ebd73be15a6c7bbfe1f6",
+    "width": 129,
+    "height": 237,
+    "bytes": 15339
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_eh3.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_eh3.png",
+    "auditCopy": "build/audit/device-assets/43d6f1ba2cbc-img_adapter_eh3.png",
+    "sha256": "43d6f1ba2cbce64b2a52f75b8946ff24db2e18ea21add89a780cdb2ae3ca86fe",
+    "width": 121,
+    "height": 250,
+    "bytes": 25352
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_fw5.png",
+    "apkPath": "res/mE.png",
+    "auditCopy": "build/audit/device-assets/83702014e660-img_adapter_fw5.png",
+    "sha256": "83702014e6603b748329c7ff1b91600cc966ba1db297c9b7299c7b8691514ff5",
+    "width": 192,
+    "height": 248,
+    "bytes": 12295
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_k19.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_k19.png",
+    "auditCopy": "build/audit/device-assets/b8dafcb000dc-img_adapter_k19.png",
+    "sha256": "b8dafcb000dcc448070a70a2111056c034a0b0a8dd1b97cfa8b11d1a424cd4e9",
+    "width": 192,
+    "height": 248,
+    "bytes": 6151
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_k7.png",
+    "apkPath": "res/4s.png",
+    "auditCopy": "build/audit/device-assets/29f8851aaee4-img_adapter_k7.png",
+    "sha256": "29f8851aaee42fa8e8f31fa44f0d4a28d7de77712ec2232f66b0045f5a059f0f",
+    "width": 137,
+    "height": 158,
+    "bytes": 6253
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_k9.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_k9.png",
+    "auditCopy": "build/audit/device-assets/1b3480fe142a-img_adapter_k9.png",
+    "sha256": "1b3480fe142aca1875f0012445b5ee0dbd7642983bccc61da0bed9d4de35b6fb",
+    "width": 174,
+    "height": 170,
+    "bytes": 15482
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_k9_pro.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_k9_pro.png",
+    "auditCopy": "build/audit/device-assets/098214e8965b-img_adapter_k9_pro.png",
+    "sha256": "098214e8965b35a7787eb638a35c06a1bcad2759156d4acd0f20ac8592294957",
+    "width": 417,
+    "height": 300,
+    "bytes": 103492
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_ka1.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_ka1.png",
+    "auditCopy": "build/audit/device-assets/427a1cfc6e29-img_adapter_ka1.png",
+    "sha256": "427a1cfc6e29dba059a373729539023496d29e0dbb8667f581b53ca7a77d495d",
+    "width": 137,
+    "height": 158,
+    "bytes": 10788
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_ka2.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_ka2.png",
+    "auditCopy": "build/audit/device-assets/aeeab8511ba7-img_adapter_ka2.png",
+    "sha256": "aeeab8511ba72ce22b1a464b7f18456097897b5c2c7d545376a8bd4d1c63d4d2",
+    "width": 137,
+    "height": 158,
+    "bytes": 10929
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_ka3.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_ka3.png",
+    "auditCopy": "build/audit/device-assets/98434582ed3e-img_adapter_ka3.png",
+    "sha256": "98434582ed3ee7a412ac5484cc524d09956dfaf71de0979f2d905d3cf13cb4d0",
+    "width": 137,
+    "height": 158,
+    "bytes": 13255
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_lcbt1.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_lcbt1.png",
+    "auditCopy": "build/audit/device-assets/843ec87c36b7-img_adapter_lcbt1.png",
+    "sha256": "843ec87c36b74e302757ba8d67fb604b7c5ecbb67cf55a38bd01eeb430440d48",
+    "width": 282,
+    "height": 282,
+    "bytes": 22141
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_lcbt2.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_lcbt2.png",
+    "auditCopy": "build/audit/device-assets/062d3e5f64d3-img_adapter_lcbt2.png",
+    "sha256": "062d3e5f64d329c123998bc9b31e763a600cbb2b398146755c080d88d41ee749",
+    "width": 282,
+    "height": 282,
+    "bytes": 32393
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_q11.png",
+    "apkPath": "res/MX.png",
+    "auditCopy": "build/audit/device-assets/da402fa33e3e-img_adapter_q11.png",
+    "sha256": "da402fa33e3e0ce490bdfca3988d0bc9014a4877f93c66aaca5cf7b58fcfdf4b",
+    "width": 192,
+    "height": 249,
+    "bytes": 11265
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_q15.png",
+    "apkPath": "res/rj.png",
+    "auditCopy": "build/audit/device-assets/468154ff32b2-img_adapter_q15.png",
+    "sha256": "468154ff32b2667589ea7848b06a09c016b1024fdedc5e9cf0cbee0d7e7aef74",
+    "width": 137,
+    "height": 158,
+    "bytes": 3222
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_q5.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_q5.png",
+    "auditCopy": "build/audit/device-assets/73576fc642ee-img_adapter_q5.png",
+    "sha256": "73576fc642ee99bf1fe4d8ee33b22aa19236d8faa395c80fc444013f47672c73",
+    "width": 129,
+    "height": 237,
+    "bytes": 20348
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_q5s.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_q5s.png",
+    "auditCopy": "build/audit/device-assets/f663c8d9cec4-img_adapter_q5s.png",
+    "sha256": "f663c8d9cec4bfd2c5f07c2f82146c053f51087b89db3843838ab076e5b9aca9",
+    "width": 129,
+    "height": 237,
+    "bytes": 33213
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_q7.png",
+    "apkPath": "res/vL.png",
+    "auditCopy": "build/audit/device-assets/9ac19bf6498f-img_adapter_q7.png",
+    "sha256": "9ac19bf6498f98fa9693c680c9d74790ca04af3a018b071bade9815362bfab52",
+    "width": 192,
+    "height": 248,
+    "bytes": 12989
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_sp3.png",
+    "apkPath": "res/CT.png",
+    "auditCopy": "build/audit/device-assets/733127fbc47c-img_adapter_sp3.png",
+    "sha256": "733127fbc47c41bddb90114b6c584ee123426e1708821ed664de26b648375ec7",
+    "width": 192,
+    "height": 248,
+    "bytes": 10407
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_utws3.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_utws3.png",
+    "auditCopy": "build/audit/device-assets/5f34137631ce-img_adapter_utws3.png",
+    "sha256": "5f34137631ce38b26da0b8d8d65da1aabb374a880f6f54c3fb77666dd5bbc299",
+    "width": 137,
+    "height": 158,
+    "bytes": 20739
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_adapter_utws5.png",
+    "apkPath": "assets/flutter_assets/images/img_adapter_utws5.png",
+    "auditCopy": "build/audit/device-assets/e85a4cef758a-img_adapter_utws5.png",
+    "sha256": "e85a4cef758a9569d905e49ce676864d7a31958f6ad0cbd59f2d3451f9730181",
+    "width": 137,
+    "height": 158,
+    "bytes": 21653
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_btr11.png",
+    "apkPath": "res/k4.png",
+    "auditCopy": "build/audit/device-assets/4ec0873fbab4-img_btr11.png",
+    "sha256": "4ec0873fbab4995ca96d8c7551ec5438bbb12f9ebf070cdfd9f6803077409b45",
+    "width": 288,
+    "height": 600,
+    "bytes": 52920
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_btr17.png",
+    "apkPath": "assets/flutter_assets/images/img_btr17.png",
+    "auditCopy": "build/audit/device-assets/9debe83f967a-img_btr17.png",
+    "sha256": "9debe83f967a9489e59803f757f871b3b6a3e74b3a5f22162887a2b690a02fb6",
+    "width": 137,
+    "height": 158,
+    "bytes": 8732
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_k13R2R_list.png",
+    "apkPath": "assets/flutter_assets/images/img_k13R2R_list.png",
+    "auditCopy": "build/audit/device-assets/21a8e65db44a-img_k13R2R_list.png",
+    "sha256": "21a8e65db44a23249c94b8dcfc9bd51e1ce50e5deb497873af36baf7564ef2c4",
+    "width": 2605,
+    "height": 1460,
+    "bytes": 1081869
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_k17_device.png",
+    "apkPath": "assets/flutter_assets/images/img_k17_device.png",
+    "auditCopy": "build/audit/device-assets/3b8ae99dae3c-img_k17_device.png",
+    "sha256": "3b8ae99dae3cff6b79b20f7c277515a0f7cb50a91a1d7358d6fde01230c94c25",
+    "width": 432,
+    "height": 172,
+    "bytes": 71638
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_nano.png",
+    "apkPath": "res/Eg.png",
+    "auditCopy": "build/audit/device-assets/52a5f4f19bd3-img_nano.png",
+    "sha256": "52a5f4f19bd3cf08ed123cba13606e0a307903d2ec233a0ee3a8870c515b445c",
+    "width": 258,
+    "height": 202,
+    "bytes": 14642
+  },
+  {
+    "decodedPath": "assets/flutter_assets/images/img_state_btr13.png",
+    "apkPath": "assets/flutter_assets/images/img_state_btr13.png",
+    "auditCopy": "build/audit/device-assets/77a5f75a3599-img_state_btr13.png",
+    "sha256": "77a5f75a3599aa3f4710d831f16b7b971fa738b6b18094efa9dcc1b155c5b5d8",
+    "width": 213,
+    "height": 438,
+    "bytes": 10866
+  },
+  {
+    "decodedPath": "res/drawable/icon_fx17_list.png",
+    "apkPath": "res/E7.png",
+    "auditCopy": "build/audit/device-assets/103dd03ac144-icon_fx17_list.png",
+    "sha256": "103dd03ac14494be02548690b03c1aadb0982f3b89500c5f30523e1b0089a946",
+    "width": 137,
+    "height": 158,
+    "bytes": 18333
+  },
+  {
+    "decodedPath": "res/drawable/icon_fx17_state.png",
+    "apkPath": "res/pr.png",
+    "auditCopy": "build/audit/device-assets/483174917b63-icon_fx17_state.png",
+    "sha256": "483174917b63313548838afb7b190ab246b5a1814dad9bca82912ed20e0c2926",
+    "width": 213,
+    "height": 438,
+    "bytes": 55428
+  },
+  {
+    "decodedPath": "res/drawable/icon_jiezi_list.png",
+    "apkPath": "res/tz.png",
+    "auditCopy": "build/audit/device-assets/3c7ce77f305b-icon_jiezi_list.png",
+    "sha256": "3c7ce77f305b437ba3650d32ed94f39a92f6682f67b6325a52fd782f790db65b",
+    "width": 2000,
+    "height": 3200,
+    "bytes": 892742
+  },
+  {
+    "decodedPath": "res/drawable/img_btr17.png",
+    "apkPath": "res/4M.png",
+    "auditCopy": "build/audit/device-assets/a00e068bc884-img_btr17.png",
+    "sha256": "a00e068bc884e6811f48aa01446fae9cdaf7a27d4d6992b3c56f7739a485eaff",
+    "width": 448,
+    "height": 480,
+    "bytes": 84090
+  },
+  {
+    "decodedPath": "res/drawable/img_melody_list.png",
+    "apkPath": "res/F9.png",
+    "auditCopy": "build/audit/device-assets/bc2ee7f0fdd2-img_melody_list.png",
+    "sha256": "bc2ee7f0fdd27a51f89f037a88e10c7c8323f179235b9ee4ef91adb961ed3284",
+    "width": 1200,
+    "height": 937,
+    "bytes": 586486
+  },
+  {
+    "decodedPath": "res/drawable/img_nano.png",
+    "apkPath": "res/nc.png",
+    "auditCopy": "build/audit/device-assets/1ca4c37cc0d4-img_nano.png",
+    "sha256": "1ca4c37cc0d456df9dc279c6c9dab590602ccb106aa348f3be83c1d9e7280e6a",
+    "width": 567,
+    "height": 397,
+    "bytes": 122017
+  },
+  {
+    "decodedPath": "res/drawable/img_qx13_list.png",
+    "apkPath": "res/Q7.png",
+    "auditCopy": "build/audit/device-assets/d028d5d22e8b-img_qx13_list.png",
+    "sha256": "d028d5d22e8b1669d4cda8129269b0b59c943d327119f604f9209627e6cea72a",
+    "width": 137,
+    "height": 158,
+    "bytes": 3394
+  },
+  {
+    "decodedPath": "res/drawable/k13_r2r_state.png",
+    "apkPath": "res/zo.png",
+    "auditCopy": "build/audit/device-assets/2f3afc0bea4c-k13_r2r_state.png",
+    "sha256": "2f3afc0bea4cdcda5bf561bc9befebdd7be1bef88de109089c4338e71236f042",
+    "width": 738,
+    "height": 516,
+    "bytes": 141173
+  },
+  {
+    "decodedPath": "res/drawable-hdpi/icon_btr5_alarm_seek_bar.png",
+    "apkPath": "res/F-.png",
+    "auditCopy": "build/audit/device-assets/f131b2edfcc1-icon_btr5_alarm_seek_bar.png",
+    "sha256": "f131b2edfcc1105d8772682e84c56d5dd7b6ef2b359027f8b2a4637d1428233a",
+    "width": 402,
+    "height": 44,
+    "bytes": 258
+  },
+  {
+    "decodedPath": "res/drawable-hdpi/icon_btr5_alarm_seek_bg.png",
+    "apkPath": "res/sq.png",
+    "auditCopy": "build/audit/device-assets/06a89ea4909f-icon_btr5_alarm_seek_bg.png",
+    "sha256": "06a89ea4909faca41dda4527daa49ee582c972bf72e5929a62977af69713dbe8",
+    "width": 402,
+    "height": 44,
+    "bytes": 1540
+  },
+  {
+    "decodedPath": "res/drawable-hdpi/icon_btr5_lcd_bar.png",
+    "apkPath": "res/YM.png",
+    "auditCopy": "build/audit/device-assets/b1a933485585-icon_btr5_lcd_bar.png",
+    "sha256": "b1a9334855858f9d1af043bf4587f3b63922dd9bc36b28401f3757cb2f81eeb6",
+    "width": 402,
+    "height": 44,
+    "bytes": 263
+  },
+  {
+    "decodedPath": "res/drawable-hdpi/icon_btr5_lcd_bg.png",
+    "apkPath": "res/7p.png",
+    "auditCopy": "build/audit/device-assets/fd3eb41800b0-icon_btr5_lcd_bg.png",
+    "sha256": "fd3eb41800b09c31a400066aa41b0dfd3a715bd03ef96b365aaaf0029e46cc60",
+    "width": 402,
+    "height": 44,
+    "bytes": 2040
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr11.png",
+    "apkPath": "res/k4.png",
+    "auditCopy": "build/audit/device-assets/4ec0873fbab4-icon_btr11.png",
+    "sha256": "4ec0873fbab4995ca96d8c7551ec5438bbb12f9ebf070cdfd9f6803077409b45",
+    "width": 288,
+    "height": 600,
+    "bytes": 52920
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_alarm_seek_bar.png",
+    "apkPath": "res/Be.png",
+    "auditCopy": "build/audit/device-assets/40db578017e0-icon_btr5_alarm_seek_bar.png",
+    "sha256": "40db578017e0562c82039bed8b5f1b58f3aadca2b43a3d85fd4af3cfcb97cdd2",
+    "width": 903,
+    "height": 96,
+    "bytes": 360
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_alarm_seek_bg.png",
+    "apkPath": "res/xs.png",
+    "auditCopy": "build/audit/device-assets/d338eddabbfb-icon_btr5_alarm_seek_bg.png",
+    "sha256": "d338eddabbfb704b9e99e16f05ce31bd0612f1a41c871468645d82cfe0fc0047",
+    "width": 903,
+    "height": 96,
+    "bytes": 2728
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_cache_seek_bar.png",
+    "apkPath": "res/Zd.png",
+    "auditCopy": "build/audit/device-assets/0dbfafdf004d-icon_btr5_cache_seek_bar.png",
+    "sha256": "0dbfafdf004d028aa694e1ad2d272a9c92aab9892fb2b613ad2525eb4cd5fdda",
+    "width": 900,
+    "height": 138,
+    "bytes": 438
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_cache_seek_bg.png",
+    "apkPath": "res/hh.png",
+    "auditCopy": "build/audit/device-assets/1975087579f7-icon_btr5_cache_seek_bg.png",
+    "sha256": "1975087579f72b930627abe4d95a73892ab894e527968790abc255275bee1961",
+    "width": 900,
+    "height": 138,
+    "bytes": 4049
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_lcd_bar.png",
+    "apkPath": "res/Be.png",
+    "auditCopy": "build/audit/device-assets/40db578017e0-icon_btr5_lcd_bar.png",
+    "sha256": "40db578017e0562c82039bed8b5f1b58f3aadca2b43a3d85fd4af3cfcb97cdd2",
+    "width": 903,
+    "height": 96,
+    "bytes": 360
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_lcd_bg.png",
+    "apkPath": "res/ie.png",
+    "auditCopy": "build/audit/device-assets/d3271e42265e-icon_btr5_lcd_bg.png",
+    "sha256": "d3271e42265e907cac69b5de980c97eb1837e3663b75f531e54d692e04e3705d",
+    "width": 903,
+    "height": 96,
+    "bytes": 2752
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_normal.png",
+    "apkPath": "res/Tb.png",
+    "auditCopy": "build/audit/device-assets/c6d80f475048-icon_btr5_normal.png",
+    "sha256": "c6d80f475048b76641725854e7856596fed71682de84e289e0f7d7698587bcf9",
+    "width": 213,
+    "height": 438,
+    "bytes": 20201
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_vol_seek_bar.png",
+    "apkPath": "res/1H.png",
+    "auditCopy": "build/audit/device-assets/82cfab198f5c-icon_btr5_vol_seek_bar.png",
+    "sha256": "82cfab198f5c64878b431675905e71b4b4922d6b0ec0f675ae7d9e2a50e14cf0",
+    "width": 900,
+    "height": 116,
+    "bytes": 395
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr5_vol_seek_bg.png",
+    "apkPath": "res/uj.png",
+    "auditCopy": "build/audit/device-assets/38ec3d76305a-icon_btr5_vol_seek_bg.png",
+    "sha256": "38ec3d76305ac393f1182afc8de82f6632643b69c842690d25369b16224649d6",
+    "width": 900,
+    "height": 116,
+    "bytes": 2464
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_btr7_ldac.png",
+    "apkPath": "res/yk.png",
+    "auditCopy": "build/audit/device-assets/9989dd4c8926-icon_btr7_ldac.png",
+    "sha256": "9989dd4c89261e82a29b2d677fbe9dc722006066c4430ad068ff65a559641baa",
+    "width": 209,
+    "height": 436,
+    "bytes": 14569
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_fp3_list.png",
+    "apkPath": "res/sG.png",
+    "auditCopy": "build/audit/device-assets/80107a73c4fe-icon_fp3_list.png",
+    "sha256": "80107a73c4fe96b475f0b7a675e7ce7533a27873355466a0348da1f8c6c15734",
+    "width": 137,
+    "height": 158,
+    "bytes": 18827
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_fp3_state.png",
+    "apkPath": "res/wA.png",
+    "auditCopy": "build/audit/device-assets/74e7092bb56d-icon_fp3_state.png",
+    "sha256": "74e7092bb56d4b06f4a259e3a34354fd45b7645f299e6ee3ecef105055bae348",
+    "width": 213,
+    "height": 438,
+    "bytes": 75507
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_k13.png",
+    "apkPath": "res/gM.png",
+    "auditCopy": "build/audit/device-assets/f3014a9f944c-icon_k13.png",
+    "sha256": "f3014a9f944ce9c886c70d4b5f711784851e094daa61ca206c5e62eac9e748c8",
+    "width": 202,
+    "height": 115,
+    "bytes": 10881
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_k13_list.png",
+    "apkPath": "res/Lh.png",
+    "auditCopy": "build/audit/device-assets/64710e080e62-icon_k13_list.png",
+    "sha256": "64710e080e621686fdc9c9ff63a43147edf37753e2515b421f49b31f0e503dc3",
+    "width": 137,
+    "height": 158,
+    "bytes": 5869
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_k13_state.png",
+    "apkPath": "res/zN.png",
+    "auditCopy": "build/audit/device-assets/2383311697fd-icon_k13_state.png",
+    "sha256": "2383311697fdfd76da564c45e4ea9abe180cd5abc32372b26c0204bfc394f010",
+    "width": 402,
+    "height": 229,
+    "bytes": 40644
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_ka5_brightness_seek_bar.png",
+    "apkPath": "res/eF.png",
+    "auditCopy": "build/audit/device-assets/03384dfe9d2c-icon_ka5_brightness_seek_bar.png",
+    "sha256": "03384dfe9d2c3e455ec05d6fa134c332d86379519d5a042caee81aa94cdd2ef9",
+    "width": 903,
+    "height": 118,
+    "bytes": 404
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_ka5_brightness_seek_bg.png",
+    "apkPath": "res/zr.png",
+    "auditCopy": "build/audit/device-assets/caef3354e8c8-icon_ka5_brightness_seek_bg.png",
+    "sha256": "caef3354e8c851ad7be590b87077b51d35d238d9154e5f190e024866a33b1a01",
+    "width": 903,
+    "height": 118,
+    "bytes": 1407
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_ka5_dismiss_seek_bar.png",
+    "apkPath": "res/mV.png",
+    "auditCopy": "build/audit/device-assets/00072c3d264a-icon_ka5_dismiss_seek_bar.png",
+    "sha256": "00072c3d264a3bf3a144dde8530ec9bed2aad36b4b8169577ddaf7e853c8f2b0",
+    "width": 903,
+    "height": 96,
+    "bytes": 352
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_ka5_dismiss_seek_bg.png",
+    "apkPath": "res/A5.png",
+    "auditCopy": "build/audit/device-assets/30bf40bb0995-icon_ka5_dismiss_seek_bg.png",
+    "sha256": "30bf40bb0995cd887d0c3950c72a30d006f2f4690b00957d2db1620e323f99c7",
+    "width": 903,
+    "height": 96,
+    "bytes": 2817
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_list_btr3.png",
+    "apkPath": "res/1D.png",
+    "auditCopy": "build/audit/device-assets/bc93d45b578c-icon_list_btr3.png",
+    "sha256": "bc93d45b578cf087d7557fdadbb7b92a3ac866a2a08fd5721342f7fd15a59416",
+    "width": 122,
+    "height": 225,
+    "bytes": 6475
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_nano_device.png",
+    "apkPath": "res/Eg.png",
+    "auditCopy": "build/audit/device-assets/52a5f4f19bd3-icon_nano_device.png",
+    "sha256": "52a5f4f19bd3cf08ed123cba13606e0a307903d2ec233a0ee3a8870c515b445c",
+    "width": 258,
+    "height": 202,
+    "bytes": 14642
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_nano_list.png",
+    "apkPath": "res/wL.png",
+    "auditCopy": "build/audit/device-assets/9ff21f1a593d-icon_nano_list.png",
+    "sha256": "9ff21f1a593d461c8b7ddac988679f6d1929b185803dfdeb8729d55b55815c17",
+    "width": 141,
+    "height": 111,
+    "bytes": 5822
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_bg.png",
+    "apkPath": "res/o6.png",
+    "auditCopy": "build/audit/device-assets/fc6dba2505ec-icon_new_btr3_bg.png",
+    "sha256": "fc6dba2505ecfbac6067d3043b0be0ee18a0e5d7f467383a4bbf42fa18a40840",
+    "width": 900,
+    "height": 48,
+    "bytes": 351
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_bluetooth.png",
+    "apkPath": "res/4q.png",
+    "auditCopy": "build/audit/device-assets/d37f0a21b949-icon_new_btr3_bluetooth.png",
+    "sha256": "d37f0a21b949ef66a78f52b04934463f7f202d4717eefe6afdf9a5d93192f556",
+    "width": 44,
+    "height": 44,
+    "bytes": 632
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_button_affirm_n.png",
+    "apkPath": "res/G1.png",
+    "auditCopy": "build/audit/device-assets/35df605edfa2-icon_new_btr3_button_affirm_n.png",
+    "sha256": "35df605edfa22fc0b24fbcb2f5f169474ab587b41bf19e256fa20678c8c4a07a",
+    "width": 309,
+    "height": 90,
+    "bytes": 1016
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_button_cancel_n.png",
+    "apkPath": "res/iK.png",
+    "auditCopy": "build/audit/device-assets/6ea54097ff27-icon_new_btr3_button_cancel_n.png",
+    "sha256": "6ea54097ff27d3016ec10cc2939660eb9b926f0ab2c8f2433aa2b9d963aee5e0",
+    "width": 309,
+    "height": 90,
+    "bytes": 1016
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_decode_select_n.png",
+    "apkPath": "res/Tr.png",
+    "auditCopy": "build/audit/device-assets/3880d26e0ae5-icon_new_btr3_decode_select_n.png",
+    "sha256": "3880d26e0ae51af98126cc32d7fe62468e48074ef42cac500d5d652c1abc7d49",
+    "width": 90,
+    "height": 90,
+    "bytes": 511
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_decode_select_p.png",
+    "apkPath": "res/ci.png",
+    "auditCopy": "build/audit/device-assets/5f3f6b45d28a-icon_new_btr3_decode_select_p.png",
+    "sha256": "5f3f6b45d28a21f9edbfa40cd99f627f60f6d5cfb0b3675d34900b0d5a2ca9f4",
+    "width": 90,
+    "height": 90,
+    "bytes": 436
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_left.png",
+    "apkPath": "res/L9.png",
+    "auditCopy": "build/audit/device-assets/d706e2cd6432-icon_new_btr3_left.png",
+    "sha256": "d706e2cd64320e1da372db34b3e269b105af32247370ea6afa076c73fc8f000f",
+    "width": 450,
+    "height": 7,
+    "bytes": 158
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_off.png",
+    "apkPath": "res/QL1.png",
+    "auditCopy": "build/audit/device-assets/67c21905220d-icon_new_btr3_off.png",
+    "sha256": "67c21905220d5ac5548047543ce854f26b2f27e2e4ecf29520fe954406cbf434",
+    "width": 144,
+    "height": 72,
+    "bytes": 1608
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_on.png",
+    "apkPath": "res/XD.png",
+    "auditCopy": "build/audit/device-assets/966b5fd5bd32-icon_new_btr3_on.png",
+    "sha256": "966b5fd5bd32dd7f2a1c4c0891367b41f600316538c813b9e49660a250748bb9",
+    "width": 144,
+    "height": 72,
+    "bytes": 1184
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_right.png",
+    "apkPath": "res/4F.png",
+    "auditCopy": "build/audit/device-assets/34b719fb8093-icon_new_btr3_right.png",
+    "sha256": "34b719fb8093c21568cab1d20be31321f1aa0dd17aa91c3e05f4a1ba2ab7542d",
+    "width": 450,
+    "height": 7,
+    "bytes": 146
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/icon_new_btr3_thumb.png",
+    "apkPath": "res/ol.png",
+    "auditCopy": "build/audit/device-assets/145171419c1c-icon_new_btr3_thumb.png",
+    "sha256": "145171419c1c94a72134d15b25ca15dd7f8e5b3813c2b6762375030fa54cd53d",
+    "width": 66,
+    "height": 66,
+    "bytes": 926
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_br13.png",
+    "apkPath": "res/yH.png",
+    "auditCopy": "build/audit/device-assets/b734d187461d-img_adapter_br13.png",
+    "sha256": "b734d187461d41fb06c7277c4c5612f7d72a040e7a11b870b8a535dcb498d214",
+    "width": 137,
+    "height": 158,
+    "bytes": 4375
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_btr15.png",
+    "apkPath": "res/1J.png",
+    "auditCopy": "build/audit/device-assets/a94a06deed4e-img_adapter_btr15.png",
+    "sha256": "a94a06deed4e39908b6fa653b6488ac7dca8a8de8b5e5c60cc9a18917e293ffb",
+    "width": 137,
+    "height": 158,
+    "bytes": 3477
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_btr3.png",
+    "apkPath": "res/-M.png",
+    "auditCopy": "build/audit/device-assets/39468f327ea4-img_adapter_btr3.png",
+    "sha256": "39468f327ea4ea53b631cd529e4287b31d6e6e4fb4ec3de95dfef4b366d0aaac",
+    "width": 129,
+    "height": 237,
+    "bytes": 7077
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_btr5.png",
+    "apkPath": "res/lV.png",
+    "auditCopy": "build/audit/device-assets/30ff7cfb2123-img_adapter_btr5.png",
+    "sha256": "30ff7cfb2123ffeb49a7e1e79f69e31dc07ffd328a919e49513ad10f963f9a3a",
+    "width": 129,
+    "height": 237,
+    "bytes": 8870
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_btr7.png",
+    "apkPath": "res/ge.png",
+    "auditCopy": "build/audit/device-assets/06e23f0eddaa-img_adapter_btr7.png",
+    "sha256": "06e23f0eddaab84b717855ede59c64faf724bddef457b6351beb6aa6a07fb022",
+    "width": 129,
+    "height": 237,
+    "bytes": 10909
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_eh3.png",
+    "apkPath": "res/jb.png",
+    "auditCopy": "build/audit/device-assets/60a54aa22518-img_adapter_eh3.png",
+    "sha256": "60a54aa22518b6a8101cd0f0683a1afb7e8fe0ec439fab88ec29b1042c11e164",
+    "width": 121,
+    "height": 250,
+    "bytes": 23595
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_fw5.png",
+    "apkPath": "res/mE.png",
+    "auditCopy": "build/audit/device-assets/83702014e660-img_adapter_fw5.png",
+    "sha256": "83702014e6603b748329c7ff1b91600cc966ba1db297c9b7299c7b8691514ff5",
+    "width": 192,
+    "height": 248,
+    "bytes": 12295
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_k7.png",
+    "apkPath": "res/4s.png",
+    "auditCopy": "build/audit/device-assets/29f8851aaee4-img_adapter_k7.png",
+    "sha256": "29f8851aaee42fa8e8f31fa44f0d4a28d7de77712ec2232f66b0045f5a059f0f",
+    "width": 137,
+    "height": 158,
+    "bytes": 6253
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_k9.png",
+    "apkPath": "res/x2.png",
+    "auditCopy": "build/audit/device-assets/796c31bd2cba-img_adapter_k9.png",
+    "sha256": "796c31bd2cbad5a40fea5649bcef9e2e2b0cca2340d5e700a3ed202d0acabf16",
+    "width": 174,
+    "height": 170,
+    "bytes": 13612
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_ka1.png",
+    "apkPath": "res/oh.png",
+    "auditCopy": "build/audit/device-assets/ffb1615c4954-img_adapter_ka1.png",
+    "sha256": "ffb1615c495440613caea6161441bf4670df665f2f2f181e0fadde2d8507e420",
+    "width": 137,
+    "height": 158,
+    "bytes": 9165
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_ka13.png",
+    "apkPath": "res/sF.png",
+    "auditCopy": "build/audit/device-assets/1c0439c8b82c-img_adapter_ka13.png",
+    "sha256": "1c0439c8b82c1ef199877ad5633c4dd5b700cdecebacc88deee1f6656a641c6d",
+    "width": 137,
+    "height": 158,
+    "bytes": 5891
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_ka2.png",
+    "apkPath": "res/-W.png",
+    "auditCopy": "build/audit/device-assets/39b9c3452420-img_adapter_ka2.png",
+    "sha256": "39b9c3452420afff2f2172c22a52b5f1a41dd1c60f4731e5acb0fa2a727cba5b",
+    "width": 137,
+    "height": 158,
+    "bytes": 9427
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_ka3.png",
+    "apkPath": "res/W8.png",
+    "auditCopy": "build/audit/device-assets/717d8135dd1f-img_adapter_ka3.png",
+    "sha256": "717d8135dd1f1ffa7db55d02346dffd1191f7b402001afdd61eb910c69a93ab4",
+    "width": 137,
+    "height": 158,
+    "bytes": 12260
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_ka5.png",
+    "apkPath": "res/31.png",
+    "auditCopy": "build/audit/device-assets/9c4234b3ffb2-img_adapter_ka5.png",
+    "sha256": "9c4234b3ffb2859905fb1fd9b1488082f14488b95ec3bae4f28623debe859a80",
+    "width": 137,
+    "height": 158,
+    "bytes": 5273
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_q11.png",
+    "apkPath": "res/MX.png",
+    "auditCopy": "build/audit/device-assets/da402fa33e3e-img_adapter_q11.png",
+    "sha256": "da402fa33e3e0ce490bdfca3988d0bc9014a4877f93c66aaca5cf7b58fcfdf4b",
+    "width": 192,
+    "height": 249,
+    "bytes": 11265
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_q15.png",
+    "apkPath": "res/rj.png",
+    "auditCopy": "build/audit/device-assets/468154ff32b2-img_adapter_q15.png",
+    "sha256": "468154ff32b2667589ea7848b06a09c016b1024fdedc5e9cf0cbee0d7e7aef74",
+    "width": 137,
+    "height": 158,
+    "bytes": 3222
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_q5.png",
+    "apkPath": "res/Kq1.png",
+    "auditCopy": "build/audit/device-assets/256c5c86cda3-img_adapter_q5.png",
+    "sha256": "256c5c86cda34e7b005914c8133c30cb3e69f403adff8a7fa7d4adcbc1de5921",
+    "width": 129,
+    "height": 237,
+    "bytes": 11989
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_q5s.png",
+    "apkPath": "res/p5.png",
+    "auditCopy": "build/audit/device-assets/9093bc344fc6-img_adapter_q5s.png",
+    "sha256": "9093bc344fc657873371813810001c84a4fab98c81541a441f7e2a110b947123",
+    "width": 129,
+    "height": 237,
+    "bytes": 24989
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_q7.png",
+    "apkPath": "res/vL.png",
+    "auditCopy": "build/audit/device-assets/9ac19bf6498f-img_adapter_q7.png",
+    "sha256": "9ac19bf6498f98fa9693c680c9d74790ca04af3a018b071bade9815362bfab52",
+    "width": 192,
+    "height": 248,
+    "bytes": 12989
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_adapter_utws3.png",
+    "apkPath": "res/Wi.png",
+    "auditCopy": "build/audit/device-assets/8453890a622f-img_adapter_utws3.png",
+    "sha256": "8453890a622fee06e01823d604ef9e3fc1f52f2217b139723d035cd0daa56cb7",
+    "width": 137,
+    "height": 158,
+    "bytes": 19769
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr13_list.png",
+    "apkPath": "res/ZG.png",
+    "auditCopy": "build/audit/device-assets/8b321b19a328-img_btr13_list.png",
+    "sha256": "8b321b19a328fb1d776aaef1016d0bac5624317874ace9dd86de0d244d79a6e3",
+    "width": 137,
+    "height": 158,
+    "bytes": 5642
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr13_state.png",
+    "apkPath": "res/5w.png",
+    "auditCopy": "build/audit/device-assets/dd3272a9fa38-img_btr13_state.png",
+    "sha256": "dd3272a9fa3805ed41ff6b15a28b951151e7f46a3c614b3e5a221d336e10c0de",
+    "width": 213,
+    "height": 438,
+    "bytes": 22283
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr15_list.png",
+    "apkPath": "res/-H.png",
+    "auditCopy": "build/audit/device-assets/41eef0bacc4a-img_btr15_list.png",
+    "sha256": "41eef0bacc4af3071c80e2fbb0103093dd9fc4900b853c08a84e07ec89dd6461",
+    "width": 192,
+    "height": 248,
+    "bytes": 6531
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr15_state.png",
+    "apkPath": "res/B1.png",
+    "auditCopy": "build/audit/device-assets/08078533dc1e-img_btr15_state.png",
+    "sha256": "08078533dc1e0f8c61aa371c6b0f2f2f464bb19a93ec28a51dc4d6923f3b025c",
+    "width": 204,
+    "height": 442,
+    "bytes": 15314
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr17_list.png",
+    "apkPath": "res/gC.png",
+    "auditCopy": "build/audit/device-assets/4e718cb18315-img_btr17_list.png",
+    "sha256": "4e718cb18315811bc696a79ec99054f05f62d713e718a3365c2c50e9f0119e7c",
+    "width": 137,
+    "height": 158,
+    "bytes": 6952
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr17_state.png",
+    "apkPath": "res/q11.png",
+    "auditCopy": "build/audit/device-assets/1fdd7b7fdd5b-img_btr17_state.png",
+    "sha256": "1fdd7b7fdd5b17d26fb990ce248209eb6523780172e97d306472991c186740d6",
+    "width": 213,
+    "height": 438,
+    "bytes": 39688
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3_aac.png",
+    "apkPath": "res/gy.png",
+    "auditCopy": "build/audit/device-assets/9945cc6eabfb-img_btr3_aac.png",
+    "sha256": "9945cc6eabfb0911a82c72ed28b48bc4c2f3c5a14c1d7f621c201598165e5be0",
+    "width": 174,
+    "height": 387,
+    "bytes": 15250
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3_aptx_ll.png",
+    "apkPath": "res/Z6.png",
+    "auditCopy": "build/audit/device-assets/ed66ec7eb4bd-img_btr3_aptx_ll.png",
+    "sha256": "ed66ec7eb4bdb5211196f69018ba6bbfa0954a95afb459044a9520cdaf91146b",
+    "width": 174,
+    "height": 387,
+    "bytes": 15222
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3_aptxhd.png",
+    "apkPath": "res/6D.png",
+    "auditCopy": "build/audit/device-assets/94cc640cc199-img_btr3_aptxhd.png",
+    "sha256": "94cc640cc199159344e5d71259ecc849deb76f72afd5b94e1c19aa568093e7c1",
+    "width": 174,
+    "height": 387,
+    "bytes": 15341
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3_ldac.png",
+    "apkPath": "res/vD1.png",
+    "auditCopy": "build/audit/device-assets/2f2d4ba35db5-img_btr3_ldac.png",
+    "sha256": "2f2d4ba35db5b4d756a4ade38c937b32ed4290b9752e71543b2f366d4c750268",
+    "width": 174,
+    "height": 387,
+    "bytes": 15308
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3_lhdc.png",
+    "apkPath": "res/0w.png",
+    "auditCopy": "build/audit/device-assets/d91f2ed89f13-img_btr3_lhdc.png",
+    "sha256": "d91f2ed89f13984379311f0f714ccaa15f5282fb0dfe93d9bcc6eabc0bb49263",
+    "width": 174,
+    "height": 387,
+    "bytes": 15269
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3_n.png",
+    "apkPath": "res/v2.png",
+    "auditCopy": "build/audit/device-assets/7d5c54b43509-img_btr3_n.png",
+    "sha256": "7d5c54b435094ef4062164594d14438b45d549219af951a27df0f056f9e1827f",
+    "width": 174,
+    "height": 387,
+    "bytes": 13174
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3_off.png",
+    "apkPath": "res/7g.png",
+    "auditCopy": "build/audit/device-assets/c04cd3459fad-img_btr3_off.png",
+    "sha256": "c04cd3459fad76379adb0260bc385a109dd957bd39044d474409fd3f619f61da",
+    "width": 174,
+    "height": 387,
+    "bytes": 13756
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3_sbc.png",
+    "apkPath": "res/cZ.png",
+    "auditCopy": "build/audit/device-assets/8ccb7bab31d5-img_btr3_sbc.png",
+    "sha256": "8ccb7bab31d53a46c4c5b3be93b1f59caa58fc8a511923f616471e4fb3485d95",
+    "width": 174,
+    "height": 387,
+    "bytes": 15217
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3k_ldac.png",
+    "apkPath": "res/c9.png",
+    "auditCopy": "build/audit/device-assets/c544f87f3981-img_btr3k_ldac.png",
+    "sha256": "c544f87f39811292ae8f37237730309629b31e984884bd422deb302de9a258e5",
+    "width": 174,
+    "height": 387,
+    "bytes": 14730
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr3k_n.png",
+    "apkPath": "res/v2.png",
+    "auditCopy": "build/audit/device-assets/7d5c54b43509-img_btr3k_n.png",
+    "sha256": "7d5c54b435094ef4062164594d14438b45d549219af951a27df0f056f9e1827f",
+    "width": 174,
+    "height": 387,
+    "bytes": 13174
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_about_1.png",
+    "apkPath": "res/Jh.png",
+    "auditCopy": "build/audit/device-assets/f09c9a267ca3-img_btr5_about_1.png",
+    "sha256": "f09c9a267ca352ee48be69f96349cc14313b50da28b53a93793a69d003af9c07",
+    "width": 970,
+    "height": 2500,
+    "bytes": 83375
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_about_2.png",
+    "apkPath": "res/-z.png",
+    "auditCopy": "build/audit/device-assets/b815c6ca745c-img_btr5_about_2.png",
+    "sha256": "b815c6ca745c76af72911b9c7c5b38a7ce16f97c84cd736e40ee04049d0127d1",
+    "width": 970,
+    "height": 3709,
+    "bytes": 233099
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_about_3.png",
+    "apkPath": "res/AE.png",
+    "auditCopy": "build/audit/device-assets/92f838ff40f7-img_btr5_about_3.png",
+    "sha256": "92f838ff40f7fdb7a18153c84f43e818430cc89dcc376c8c15224d2b986014b2",
+    "width": 970,
+    "height": 3971,
+    "bytes": 145826
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_about_4.png",
+    "apkPath": "res/sZ.png",
+    "auditCopy": "build/audit/device-assets/f973d70c3baa-img_btr5_about_4.png",
+    "sha256": "f973d70c3baa122853fe0c278cc00c492da4533fbf6276a0532a280f6589915b",
+    "width": 970,
+    "height": 895,
+    "bytes": 54089
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_about_5.png",
+    "apkPath": "res/8S.png",
+    "auditCopy": "build/audit/device-assets/0dc979df7134-img_btr5_about_5.png",
+    "sha256": "0dc979df7134612ae1171f49e2623a51e93d213a5e426644d659e34bdc82b8bd",
+    "width": 970,
+    "height": 1226,
+    "bytes": 83838
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_about_6.png",
+    "apkPath": "res/qZ.png",
+    "auditCopy": "build/audit/device-assets/5c1b62637853-img_btr5_about_6.png",
+    "sha256": "5c1b6263785369628ddc3918b66776268e70a14ce61409a3dd9625d1dd76ee30",
+    "width": 971,
+    "height": 406,
+    "bytes": 10275
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_filter_1.png",
+    "apkPath": "res/XU.png",
+    "auditCopy": "build/audit/device-assets/17fdcdcabcc2-img_btr5_filter_1.png",
+    "sha256": "17fdcdcabcc2e2fd95bfb5056096308dc2498d1a8c1e05a176653b94711d0590",
+    "width": 574,
+    "height": 217,
+    "bytes": 10576
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_filter_2.png",
+    "apkPath": "res/yg.png",
+    "auditCopy": "build/audit/device-assets/101a3f34d908-img_btr5_filter_2.png",
+    "sha256": "101a3f34d908507d0723398f0d61b6f5eae723ae232a54fd7cd05530e43cea03",
+    "width": 574,
+    "height": 217,
+    "bytes": 6851
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_filter_3.png",
+    "apkPath": "res/FF.png",
+    "auditCopy": "build/audit/device-assets/5ae5a65ec2db-img_btr5_filter_3.png",
+    "sha256": "5ae5a65ec2db06eb3303f25757e4c66ca40575bc6d2045228ce07a88a8b87cfc",
+    "width": 574,
+    "height": 217,
+    "bytes": 11364
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_filter_4.png",
+    "apkPath": "res/mM.png",
+    "auditCopy": "build/audit/device-assets/3a48883a4ebb-img_btr5_filter_4.png",
+    "sha256": "3a48883a4ebbb4118f9d0b200c369da746ac732d3bc38d8fc94021c256d997cc",
+    "width": 574,
+    "height": 217,
+    "bytes": 8685
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_filter_5.png",
+    "apkPath": "res/y4.png",
+    "auditCopy": "build/audit/device-assets/2adcb1bb207d-img_btr5_filter_5.png",
+    "sha256": "2adcb1bb207d0e7bfab0f6bf97f45af5e71e9c73e0d8a31796419078c696fd81",
+    "width": 574,
+    "height": 217,
+    "bytes": 9814
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_filter_6.png",
+    "apkPath": "res/h4.png",
+    "auditCopy": "build/audit/device-assets/48a97505b3b0-img_btr5_filter_6.png",
+    "sha256": "48a97505b3b085686ca0016d8bd8e091c07525533c392250cb2a9ccfc2972942",
+    "width": 574,
+    "height": 217,
+    "bytes": 12231
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_filter_7.png",
+    "apkPath": "res/XC.png",
+    "auditCopy": "build/audit/device-assets/2006f6f50321-img_btr5_filter_7.png",
+    "sha256": "2006f6f5032128cf1fa016eba3fe8a5c08f7c600c9b030c39c3caeebe96f0c10",
+    "width": 574,
+    "height": 217,
+    "bytes": 9695
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_filter_8.png",
+    "apkPath": "res/iQ.png",
+    "auditCopy": "build/audit/device-assets/d4e10e538574-img_btr5_filter_8.png",
+    "sha256": "d4e10e538574523ff692a721a719eafe7752b83711af2c198dbb14734d1373c7",
+    "width": 574,
+    "height": 217,
+    "bytes": 9867
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_btr5_normal.png",
+    "apkPath": "res/2W.png",
+    "auditCopy": "build/audit/device-assets/09be296a17af-img_btr5_normal.png",
+    "sha256": "09be296a17afedf958d4f9065b616890294c88953c15d7e026655c45867be815",
+    "width": 213,
+    "height": 438,
+    "bytes": 21363
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_dsp_list.png",
+    "apkPath": "res/hc.png",
+    "auditCopy": "build/audit/device-assets/4474ac29bf78-img_dsp_list.png",
+    "sha256": "4474ac29bf7899715273c5d307df4a588923481e1a45ca19098d216a801e3f32",
+    "width": 137,
+    "height": 158,
+    "bytes": 3210
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_eq_new_btr3_thumb.png",
+    "apkPath": "res/Vg.png",
+    "auditCopy": "build/audit/device-assets/fd9d27706f9c-img_eq_new_btr3_thumb.png",
+    "sha256": "fd9d27706f9c270a7544692c6ff7e0173adc61b14c4ae913190f874c96096229",
+    "width": 60,
+    "height": 60,
+    "bytes": 849
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ja11_list.png",
+    "apkPath": "res/AB.png",
+    "auditCopy": "build/audit/device-assets/6427b184585a-img_ja11_list.png",
+    "sha256": "6427b184585aa9e715daeee039411695a9111eea7d449496ce309d9e9524ab14",
+    "width": 192,
+    "height": 248,
+    "bytes": 3822
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ja11_state.png",
+    "apkPath": "res/Ii.png",
+    "auditCopy": "build/audit/device-assets/b8a8e1c4411b-img_ja11_state.png",
+    "sha256": "b8a8e1c4411b225853870dd4fcefaae49d18fd2cfcb03e7bb2838a4885c196f4",
+    "width": 915,
+    "height": 915,
+    "bytes": 32173
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_k17_device.png",
+    "apkPath": "res/SP.png",
+    "auditCopy": "build/audit/device-assets/292d2244744c-img_k17_device.png",
+    "sha256": "292d2244744cf7bdbb757a51e3f6248c35d03334afe6c8422bc28de1755c9a81",
+    "width": 1080,
+    "height": 692,
+    "bytes": 395790
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_k19.png",
+    "apkPath": "res/18.png",
+    "auditCopy": "build/audit/device-assets/e64f9fdb56fd-img_k19.png",
+    "sha256": "e64f9fdb56fd7c577898cabff13b2797de9338f156adc9012d9152654e8e0b94",
+    "width": 137,
+    "height": 158,
+    "bytes": 6293
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_k19_list.png",
+    "apkPath": "res/u2.png",
+    "auditCopy": "build/audit/device-assets/9e8244ba56c7-img_k19_list.png",
+    "sha256": "9e8244ba56c7962019c3f1c6aa5d6b980f47c7cb9b1a513293e0a036fff8faa1",
+    "width": 192,
+    "height": 248,
+    "bytes": 13863
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_k19_state.png",
+    "apkPath": "res/Kq.png",
+    "auditCopy": "build/audit/device-assets/6cb5baef0da1-img_k19_state.png",
+    "sha256": "6cb5baef0da1650014ea7a797fd675cb599977a5bece4efc21ffbc6195511319",
+    "width": 204,
+    "height": 442,
+    "bytes": 35464
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka11_list.png",
+    "apkPath": "res/I4.png",
+    "auditCopy": "build/audit/device-assets/f3d572b6a3bf-img_ka11_list.png",
+    "sha256": "f3d572b6a3bf616b8ca27a3b991962e1bd0858152bac1ca6fb668a1bc086fdc1",
+    "width": 192,
+    "height": 248,
+    "bytes": 3235
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka11_state.png",
+    "apkPath": "res/rI.png",
+    "auditCopy": "build/audit/device-assets/52132dd6b3ac-img_ka11_state.png",
+    "sha256": "52132dd6b3ac2696e6bcc215de77fb79aca9e00d624493bb110c1a149167c3c9",
+    "width": 204,
+    "height": 442,
+    "bytes": 6030
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka13_list.png",
+    "apkPath": "res/4G.png",
+    "auditCopy": "build/audit/device-assets/a2c0a52a5bf1-img_ka13_list.png",
+    "sha256": "a2c0a52a5bf17968e2d804afaf5a29c0eaa1a2cf79498f8d5caed6a83a2c3634",
+    "width": 192,
+    "height": 248,
+    "bytes": 11640
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka13_state.png",
+    "apkPath": "res/Z8.png",
+    "auditCopy": "build/audit/device-assets/055f7edafef1-img_ka13_state.png",
+    "sha256": "055f7edafef1983a4adcfd89805fe88f5fa95f4b1ef37bcce41bcf22cec4f752",
+    "width": 204,
+    "height": 442,
+    "bytes": 33366
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka15_list.png",
+    "apkPath": "res/-4.png",
+    "auditCopy": "build/audit/device-assets/d10860284e11-img_ka15_list.png",
+    "sha256": "d10860284e11dc814492c4cce4a4a9f76cae3e9a1558c79a9432b83ad093a59e",
+    "width": 149,
+    "height": 300,
+    "bytes": 24176
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka17_hid_selection_cn.png",
+    "apkPath": "res/cs.png",
+    "auditCopy": "build/audit/device-assets/df3e39aad8a8-img_ka17_hid_selection_cn.png",
+    "sha256": "df3e39aad8a863d8aa51e52aff24cc9fe4da5ed88c3114aa00fbd1be01ce2843",
+    "width": 848,
+    "height": 4726,
+    "bytes": 110864
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka17_hid_selection_en.png",
+    "apkPath": "res/Bp.png",
+    "auditCopy": "build/audit/device-assets/22d9f0dac05e-img_ka17_hid_selection_en.png",
+    "sha256": "22d9f0dac05e31bd8e21e95fe51fc8a091b240d4498a67e08023d617893fd880",
+    "width": 1363,
+    "height": 4726,
+    "bytes": 169137
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka17_list.png",
+    "apkPath": "res/G_.png",
+    "auditCopy": "build/audit/device-assets/32b94899d139-img_ka17_list.png",
+    "sha256": "32b94899d1392df13a14b57e9b775d59057e14a760b1df88405a38b3dcce15bd",
+    "width": 192,
+    "height": 248,
+    "bytes": 7361
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka17_state.png",
+    "apkPath": "res/lU1.png",
+    "auditCopy": "build/audit/device-assets/7e7f0d5242f6-img_ka17_state.png",
+    "sha256": "7e7f0d5242f62f3a1de0b924dfe9c6c61855e35369dfc53a79681657ce0e3168",
+    "width": 915,
+    "height": 915,
+    "bytes": 66262
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka1_list.png",
+    "apkPath": "res/Wl.png",
+    "auditCopy": "build/audit/device-assets/b0a8d65df2f6-img_ka1_list.png",
+    "sha256": "b0a8d65df2f6c3a1c9613d723638b4c9a22409e766633a8042d0291576381b7a",
+    "width": 192,
+    "height": 248,
+    "bytes": 19494
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka2_filter_5.png",
+    "apkPath": "res/T1.png",
+    "auditCopy": "build/audit/device-assets/e8c7a7a4e667-img_ka2_filter_5.png",
+    "sha256": "e8c7a7a4e6676e84bd7ccffbfc58f8549792bb9a4f907fcd66083aece0412527",
+    "width": 573,
+    "height": 219,
+    "bytes": 7702
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka2_list.png",
+    "apkPath": "res/my.png",
+    "auditCopy": "build/audit/device-assets/a55b9ee948f0-img_ka2_list.png",
+    "sha256": "a55b9ee948f0240e6d1fc22ce00a69819cc6f5a6c628eeb0f3cbaf49965a9c9a",
+    "width": 192,
+    "height": 248,
+    "bytes": 20921
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka3_list.png",
+    "apkPath": "res/0M.png",
+    "auditCopy": "build/audit/device-assets/98d66ed650cb-img_ka3_list.png",
+    "sha256": "98d66ed650cb5addb572f59881521a0c2a7ad9efa8a7305517dc2a4e311b2e5a",
+    "width": 97,
+    "height": 257,
+    "bytes": 18909
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka5_list.png",
+    "apkPath": "res/XS.png",
+    "auditCopy": "build/audit/device-assets/f1ee45987b07-img_ka5_list.png",
+    "sha256": "f1ee45987b07484f1583c77b1b9bc861801f3fb08bce8eca253d9e2e364a20b8",
+    "width": 192,
+    "height": 248,
+    "bytes": 9997
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_ka5_state.png",
+    "apkPath": "res/lw.png",
+    "auditCopy": "build/audit/device-assets/df1134411c7c-img_ka5_state.png",
+    "sha256": "df1134411c7c38255d6b72f6ef18a480b7638b490e6de021b7980db762eb4728",
+    "width": 204,
+    "height": 442,
+    "bytes": 26939
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_list_btr3.png",
+    "apkPath": "res/VW.png",
+    "auditCopy": "build/audit/device-assets/0c5baff96a46-img_list_btr3.png",
+    "sha256": "0c5baff96a46397f1fa8385b32d26eb9c86aab8316aed7d6b5b7408316bb4405",
+    "width": 282,
+    "height": 282,
+    "bytes": 34731
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_list_btr3k.png",
+    "apkPath": "res/pL.png",
+    "auditCopy": "build/audit/device-assets/2ba7453c4c50-img_list_btr3k.png",
+    "sha256": "2ba7453c4c5020dbcb8f02750fa37a3c29af67e0545c0935e5d1ffe4314809f8",
+    "width": 282,
+    "height": 282,
+    "bytes": 13355
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_list_btr5.png",
+    "apkPath": "res/2B.png",
+    "auditCopy": "build/audit/device-assets/1502d28b17f4-img_list_btr5.png",
+    "sha256": "1502d28b17f499e0bc34f8d20b82c79e619961f5a973c5d045a983d35bc005df",
+    "width": 282,
+    "height": 282,
+    "bytes": 27556
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_new_btr3_eq_bar_bg.png",
+    "apkPath": "res/hN.png",
+    "auditCopy": "build/audit/device-assets/343eb871aa1d-img_new_btr3_eq_bar_bg.png",
+    "sha256": "343eb871aa1d8b8ff89a66c48cbaeaf1c5a6c044b5a555303ad88ea10545bc8b",
+    "width": 31,
+    "height": 666,
+    "bytes": 402
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_new_btr3_eq_figure_y.png",
+    "apkPath": "res/FT.png",
+    "auditCopy": "build/audit/device-assets/dcb1f932144e-img_new_btr3_eq_figure_y.png",
+    "sha256": "dcb1f932144e62621923284884fc06120bceece1955de948d5c2697a7b0c0f86",
+    "width": 102,
+    "height": 690,
+    "bytes": 2588
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_new_btr3_eq_scroll_bg.png",
+    "apkPath": "res/xi.png",
+    "auditCopy": "build/audit/device-assets/b8eee2d3f629-img_new_btr3_eq_scroll_bg.png",
+    "sha256": "b8eee2d3f629f3dcdbc32ea14ea694d3d1cae4519b0788fa510b0b085fdfbe5c",
+    "width": 1002,
+    "height": 903,
+    "bytes": 2353
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_new_btr3_eq_seekbar_progress_down.png",
+    "apkPath": "res/LK.png",
+    "auditCopy": "build/audit/device-assets/b4821bfba46a-img_new_btr3_eq_seekbar_progress_down.png",
+    "sha256": "b4821bfba46a7900590e930e7f663b7881a0342906c368e5176a21ee5ec7fa3d",
+    "width": 7,
+    "height": 333,
+    "bytes": 159
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_new_btr3_explain1.png",
+    "apkPath": "res/7R1.png",
+    "auditCopy": "build/audit/device-assets/3bcbc7b6396b-img_new_btr3_explain1.png",
+    "sha256": "3bcbc7b6396bd5debcf89fd5a5c9c1e10d8c6f322ad8d7020c3b50b348e926d9",
+    "width": 954,
+    "height": 1578,
+    "bytes": 69252
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_new_btr3_explain2.png",
+    "apkPath": "res/kK.png",
+    "auditCopy": "build/audit/device-assets/a480bbb3e9b9-img_new_btr3_explain2.png",
+    "sha256": "a480bbb3e9b982ff2caf441736814a860cb8a3db2df8ebb20f26d5431ef35609",
+    "width": 954,
+    "height": 594,
+    "bytes": 45175
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_new_btr3_explain3.png",
+    "apkPath": "res/pm.png",
+    "auditCopy": "build/audit/device-assets/9a0074306131-img_new_btr3_explain3.png",
+    "sha256": "9a00743061314038d01d36f54c24dd813e4655a2c027d935dc984208105a6cfc",
+    "width": 952,
+    "height": 1223,
+    "bytes": 56087
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_qx13_state.png",
+    "apkPath": "res/kC.png",
+    "auditCopy": "build/audit/device-assets/62eaebdc16ef-img_qx13_state.png",
+    "sha256": "62eaebdc16ef8fcb8c721a66041f67607e08928aeef4b4a95c92712f44ba6132",
+    "width": 212,
+    "height": 438,
+    "bytes": 9813
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_state_ka1.png",
+    "apkPath": "res/Qu.png",
+    "auditCopy": "build/audit/device-assets/23afe93e33e6-img_state_ka1.png",
+    "sha256": "23afe93e33e6cd4bf7597a227e557aabdc692e825c40a0ce48b141ff04776fc9",
+    "width": 364,
+    "height": 438,
+    "bytes": 62467
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_state_ka2.png",
+    "apkPath": "res/6b.png",
+    "auditCopy": "build/audit/device-assets/46ab952889c3-img_state_ka2.png",
+    "sha256": "46ab952889c3964b35d1bf40d51107bbb7e8f348ba96c097acf15a7c6708223f",
+    "width": 435,
+    "height": 435,
+    "bytes": 55531
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_state_ka3.png",
+    "apkPath": "res/HR.png",
+    "auditCopy": "build/audit/device-assets/990a718417b7-img_state_ka3.png",
+    "sha256": "990a718417b7b4cbfc656db96438fb1318410f833139331606397f5debf208bf",
+    "width": 149,
+    "height": 396,
+    "bytes": 45514
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_tiny_a.png",
+    "apkPath": "res/OC.png",
+    "auditCopy": "build/audit/device-assets/5311e42b7f8f-img_tiny_a.png",
+    "sha256": "5311e42b7f8fc1b0031613fe90d2b00305d83c5626ad70bd0f06c8a7ba9657e7",
+    "width": 1488,
+    "height": 1012,
+    "bytes": 1001881
+  },
+  {
+    "decodedPath": "res/drawable-xxhdpi/img_tiny_b.png",
+    "apkPath": "res/b-.png",
+    "auditCopy": "build/audit/device-assets/89bc81b91106-img_tiny_b.png",
+    "sha256": "89bc81b911068ce8c372bdb253e5d37140af9d298b3e9e962bf69c50e1da0973",
+    "width": 1814,
+    "height": 1204,
+    "bytes": 1267933
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_btr5_about_1.png",
+    "apkPath": "res/nH.png",
+    "auditCopy": "build/audit/device-assets/749ee85142b7-img_btr5_about_1.png",
+    "sha256": "749ee85142b7640df60c8cb8834bba68d348a6dd8858a81ec3d1d4475a1f5476",
+    "width": 970,
+    "height": 2278,
+    "bytes": 163526
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_btr5_about_2.png",
+    "apkPath": "res/c8.png",
+    "auditCopy": "build/audit/device-assets/5ae3e21163bb-img_btr5_about_2.png",
+    "sha256": "5ae3e21163bbc8d3df808c70a84ebc1c4f3df72d5a77e365c50581f97873a02c",
+    "width": 970,
+    "height": 2898,
+    "bytes": 176067
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_btr5_about_3.png",
+    "apkPath": "res/sH.png",
+    "auditCopy": "build/audit/device-assets/4b0c7a422774-img_btr5_about_3.png",
+    "sha256": "4b0c7a4227744e8eea38b0afc6125ca4e6fcbc6cb8247d7e9a920d1645e9aecf",
+    "width": 970,
+    "height": 4043,
+    "bytes": 151799
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_btr5_about_4.png",
+    "apkPath": "res/tW1.png",
+    "auditCopy": "build/audit/device-assets/4b326b09c4a3-img_btr5_about_4.png",
+    "sha256": "4b326b09c4a3d9e629d0dd8761b65080f3420cd2b27284bd565466c736c3f811",
+    "width": 970,
+    "height": 692,
+    "bytes": 73468
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_btr5_about_5.png",
+    "apkPath": "res/GW.png",
+    "auditCopy": "build/audit/device-assets/b9f1b900db0b-img_btr5_about_5.png",
+    "sha256": "b9f1b900db0b8842f796708384b0c0df92d022181507636999172b77aa3a729c",
+    "width": 970,
+    "height": 1070,
+    "bytes": 77961
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_btr5_about_6.png",
+    "apkPath": "res/u6.png",
+    "auditCopy": "build/audit/device-assets/cc46709b8f8a-img_btr5_about_6.png",
+    "sha256": "cc46709b8f8abe8af4cf868ebdb2ef9ca73099d284e531430def5cd8d5f93647",
+    "width": 971,
+    "height": 295,
+    "bytes": 16851
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_new_btr3_explain1.png",
+    "apkPath": "res/ls2.png",
+    "auditCopy": "build/audit/device-assets/2dca98c21c59-img_new_btr3_explain1.png",
+    "sha256": "2dca98c21c595b1067540e377c039b9bc36d4cb693a9663da0ef9d4567fe0fd5",
+    "width": 954,
+    "height": 1370,
+    "bytes": 116345
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_new_btr3_explain2.png",
+    "apkPath": "res/9u.png",
+    "auditCopy": "build/audit/device-assets/37b031cc817f-img_new_btr3_explain2.png",
+    "sha256": "37b031cc817f12bf4382711f11edb91406655bad8766e96a5ec32457aeddb2fd",
+    "width": 947,
+    "height": 412,
+    "bytes": 32073
+  },
+  {
+    "decodedPath": "res/drawable-zh-xxhdpi/img_new_btr3_explain3.png",
+    "apkPath": "res/7D.png",
+    "auditCopy": "build/audit/device-assets/2e003d6cb85e-img_new_btr3_explain3.png",
+    "sha256": "2e003d6cb85e95ca4ef43381fa0368895150c085b957fab67f62fc6e31247176",
+    "width": 952,
+    "height": 1223,
+    "bytes": 52690
+  }
+]
