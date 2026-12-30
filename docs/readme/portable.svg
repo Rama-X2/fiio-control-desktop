@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="40" viewBox="0 0 164 40" role="img" aria-label="Portable (.zip)">
+  <title>Portable (.zip)</title>
+  <rect x=".5" y=".5" width="163" height="39" rx="8" fill="#272b35" stroke="#535969"/>
+  <g transform="translate(15 8)" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 4h18v5H3zM5 9v11h14V9M10 13h4"/></g>
+  <text x="96" y="25" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600">Portable (.zip)</text>
+</svg>
