@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build and Distribution Packages
+dist/
+build/
+*.exe
+*.zip
+
+# Temporary & Large files
+apk_extracted/
+*.apk
+*.log
+.system_generated/
+config/
+resources/curves/measurement/
+resources/curves/target/
+resources/curves/*-list.json
+resources/curves/manifest.json
+resources/curves/progress.json
+
+# OS and Editor
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vscode/
+.idea/

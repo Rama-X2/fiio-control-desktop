@@ -1,0 +1,33 @@
+name: Verify and package Windows
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: node node_modules/electron/install.js
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build:all
+      - run: node scripts/verify-release.mjs
+      - run: node scripts/hygiene.mjs
+      - run: node scripts/packaged-smoke.mjs
+      - run: ./scripts/test-installers.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FiiO-Control-Windows-x64
+          path: |
+            dist/FiiO-Control-Portable-*-win-x64.zip
+            dist/FiiO-Control-Setup-*-x64.exe
+            dist/SHA256SUMS.txt
+            dist/release-manifest.json

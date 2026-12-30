@@ -1,0 +1,10 @@
+# GitHub Linguist language detection overrides
+# Map compiled web bundle to Vue so GitHub displays Vue in repository languages
+web_offline/static/js/*.js linguist-language=Vue
+web_offline/static/css/*.css linguist-language=Vue
+
+# Windows / Linux newline normalization
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.sh text eol=lf
