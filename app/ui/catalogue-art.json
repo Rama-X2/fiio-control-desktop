@@ -1,0 +1,342 @@
+{
+  "airamp": {
+    "file": "product-airamp.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174348120.png",
+    "sha256": "9fc8fd2bf99a91079bc4e62f853e086af7eb08d23a703b1baa4796260ecef52a"
+  },
+  "airlink": {
+    "file": "product-airlink.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/11628081.png",
+    "sha256": "fa308391c4abe2ada50f25a268bb003f516e637aa948900c303a9d80b938e89d"
+  },
+  "br13": {
+    "file": "product-br13.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/8294922.png",
+    "sha256": "4c3e0af0f0331ef954230bd84216b69265864da9fbda6540ef057eb82534500f"
+  },
+  "br15r2r": {
+    "file": "product-br15r2r.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/11658739.png",
+    "sha256": "41dfdd2977261d71f6549acd3108752508d71c85de0528d22c9745e106d2307e"
+  },
+  "bt11": {
+    "file": "product-bt11.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/9656496.png",
+    "sha256": "7995483c248419bc5113b02d509c57517faaa3c7b575d4a2167bb07b80663b94"
+  },
+  "bta30": {
+    "file": "product-bta30.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5254064.png",
+    "sha256": "8f03492780e4ea901697258a225b5c580abb5208b97131703a3526611e3540a2"
+  },
+  "bta30pro": {
+    "file": "product-bta30pro.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5296426.png",
+    "sha256": "162adca5039eb7e2ae2a5fda6b1d139fb68fcecd3c18257b0840d2c5be18cc64"
+  },
+  "btr13": {
+    "file": "product-btr13.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/9718444.png",
+    "sha256": "5f0e2a4ca1a2de5a739c49c978aadd5031fa4db61a77ebf1f2c092d820b911b1"
+  },
+  "btr15": {
+    "file": "product-btr15.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/8377988.png",
+    "sha256": "2fef21a9a1d1ff6f395ec2612442935b6435f8194582261735d3222b59b3aefd"
+  },
+  "btr17": {
+    "file": "product-btr17.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/10055677.png",
+    "sha256": "7170d08f0a7d704436db14104170c06c3ffe38265114553c7ada16e7a078084d"
+  },
+  "btr25": {
+    "file": "product-btr25.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174438970.png",
+    "sha256": "03f1c7ed0665cd838cf97a5ee1a0477a28249342f443077efb4e1f973544d1c3"
+  },
+  "btr3": {
+    "file": "product-btr3.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5253599.png",
+    "sha256": "f6e7ff021509933db28a570973fe19b555da530576f46c30b56debed50856e98"
+  },
+  "btr3k": {
+    "file": "product-btr3k.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/8378004.png",
+    "sha256": "229b977ef4669fa1b8f3b36741e2a3d3da94b285f8a2906971f958d24af8d7b4"
+  },
+  "btr5": {
+    "file": "product-btr5.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5253601.png",
+    "sha256": "40abdab8ed6515ba585533870f821ef7ff18371059dfce42a2891bbdbdb93946"
+  },
+  "btr52021": {
+    "file": "product-btr52021.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5253601.png",
+    "sha256": "40abdab8ed6515ba585533870f821ef7ff18371059dfce42a2891bbdbdb93946"
+  },
+  "btr7": {
+    "file": "product-btr7.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/8378002.png",
+    "sha256": "914e1ad4e3c86e8109133b3cf7979ab9af678a2832a7f958a3e8e5e25a02867e"
+  },
+  "dspaudio": {
+    "file": "img_dsp_list.png",
+    "source": "res/hc.png",
+    "sha256": "4474ac29bf7899715273c5d307df4a588923481e1a45ca19098d216a801e3f32"
+  },
+  "eh11": {
+    "file": "product-eh11.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/173766474.png",
+    "sha256": "32911fc283439e8a362cf13a187369b3d0983a96e5b9821c9aae944001bae764"
+  },
+  "eh3nc": {
+    "file": "product-eh3nc.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5239677.png",
+    "sha256": "fe34db944913b4669edc64df0a1ee6e0596be40495c92ce66e00121d3a5cca58"
+  },
+  "fg3": {
+    "file": "product-fg3.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174250857.png",
+    "sha256": "879371d6398f97d9f4358d127aaeffb0cbf1eeac71542e36aa5d18d95a5c9d03"
+  },
+  "fp3": {
+    "file": "product-fp3.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/9952144.png",
+    "sha256": "956b9d321c327d4c60440f7f285dbdfcff0e82031d2d1177c79886f13652cc43"
+  },
+  "fw3": {
+    "file": "product-fw3.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/7849336.png",
+    "sha256": "a47685a53abe55e1ec9ee675e92b1d10e179545a00e668f7d7e01610be652b85"
+  },
+  "fw5": {
+    "file": "product-fw5.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/6972422.png",
+    "sha256": "80718c9b6a1ef4c07fcce4ec5592aa35dfcee42aab0f3433e6406c45b50facaf"
+  },
+  "fx17": {
+    "file": "product-fx17.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/10573035.png",
+    "sha256": "d74d496a807aa7659c632c249288fc4bd178a43c0c748aae2370ceb163e24511"
+  },
+  "fx25": {
+    "file": "product-fx25.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174393561.png",
+    "sha256": "752af78e16edb93f2088420af71a801873668a8029a1f489f77930d75a52de80"
+  },
+  "ja11": {
+    "file": "product-ja11.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/9363836.png",
+    "sha256": "5e08d90abc2d7541a8200a174d71660eaa6f9256d1b20048c87b0081fc08f8c9"
+  },
+  "jd1gaming": {
+    "file": "product-jd1gaming.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174413052.png",
+    "sha256": "ea94a18aa95575819763cdc97508a4dff99097985bc0dbd213086da0ce112611"
+  },
+  "jiezi": {
+    "file": "product-jiezi.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/11345928.png",
+    "sha256": "b828988e262b4365efc9f81c385ef8f970a98a873660f8d056483b0f2126a305"
+  },
+  "k13": {
+    "file": "product-k13.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174361314.png",
+    "sha256": "121cb3f6304d5994d7846fc33f769a4ed8183232412b0dc94120c1a648ff7f1e"
+  },
+  "k13r2r": {
+    "file": "product-k13r2r.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/11415042.png",
+    "sha256": "69c2820e539bcf9e715344509e95a6d4008e3be728c50fb619ecdc6558bfd2df"
+  },
+  "k15": {
+    "file": "product-k15.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/11281048.png",
+    "sha256": "e1bfc3e066fd11e4ece91fd36b1c1142fb01006b2fa2b92cee65236b79845985"
+  },
+  "k17": {
+    "file": "product-k17.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/10351676.png",
+    "sha256": "18a1de94791ed354b46614b0cda550f173b9b9e1ee3846f687a23207e2076c0b"
+  },
+  "k17r2r": {
+    "file": "product-k17r2r.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174293999.png",
+    "sha256": "78497876208ac8c18a0aa7d66cb7279c03c261e1ea0f86e4e6100c8b48e1805a"
+  },
+  "k19": {
+    "file": "product-k19.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/9442239.png",
+    "sha256": "014f694801132638c029ca8479fd3f5d174db73abf5d6f0b9b7dbbdf87d9cd21"
+  },
+  "k7": {
+    "file": "product-k7.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/6974509.png",
+    "sha256": "c92f5df816e53f0c8afbfbb2af513963ebd77e736fb7359b6054c655ed7500a0"
+  },
+  "k9": {
+    "file": "product-k9.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/7201319.png",
+    "sha256": "4df615d7abb198ccb2e7d698459445bc19b2c7a15dbf8e06500696f160a0e2d3"
+  },
+  "k9pro": {
+    "file": "product-k9pro.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5254088.png",
+    "sha256": "a94eea93db591911376f76a549fd8b2e9032ac3412f211b331dbfb073493cf55"
+  },
+  "k9proess": {
+    "file": "product-k9proess.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/7685943.png",
+    "sha256": "a0626414464ad6de46a9c26caf9c48433f41bbca36ffd2ee874101b354cc30f7"
+  },
+  "ka1": {
+    "file": "product-ka1.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5741222.png",
+    "sha256": "256a6e01ba5fd1fb75a91e372406a4cc3688c7fb2f2948d87587012bb57c7193"
+  },
+  "ka11": {
+    "file": "product-ka11.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/8757752.png",
+    "sha256": "aaa055a073b298961f1faf5c4951c071a11f9ab512d3cedfe4cfed732adc4157"
+  },
+  "ka13": {
+    "file": "product-ka13.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/8178258.png",
+    "sha256": "11d6b035db8f9f3e8e4eda382a02ee6558f6da84f7afc96f54993f1538f2c0fb"
+  },
+  "ka15": {
+    "file": "product-ka15.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/9811566.png",
+    "sha256": "bd496f5a44c62771d4f59bd6bb3a44a19d7fb42cb1772346f2e88b06ce7cae09"
+  },
+  "ka17": {
+    "file": "product-ka17.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/8725109.png",
+    "sha256": "55a5f1bd93eedd587e2c5e014a25751dc15ccf7bcec7cb7e64b8abdafe7848ab"
+  },
+  "ka2": {
+    "file": "product-ka2.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/6062147.png",
+    "sha256": "64a23a26f013bbe7f0c5426ea5bc26b777953862de413c9b82fc4e681eaeb53b"
+  },
+  "ka3": {
+    "file": "product-ka3.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5253769.png",
+    "sha256": "c9d960e50211fd0686c978bfed766ec74dbb37c09ea7aeab761e0ab446145676"
+  },
+  "ka5": {
+    "file": "product-ka5.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/7580601.png",
+    "sha256": "f30df02d15b1225ebd2be3a0c52a5ddf6c7774b4556d96974fceb56d63c6f71a"
+  },
+  "lcbt1": {
+    "file": "img_adapter_lcbt1.png",
+    "source": "assets/flutter_assets/images/img_adapter_lcbt1.png",
+    "sha256": "843ec87c36b74e302757ba8d67fb604b7c5ecbb67cf55a38bd01eeb430440d48"
+  },
+  "lcbt2": {
+    "file": "product-lcbt2.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5254066.png",
+    "sha256": "38c1512d8fd1e9ab55468f6c9e4d78d7becdc1b3670bcd12843bf3261000c5d7"
+  },
+  "mage": {
+    "file": "product-mage.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174413723.png",
+    "sha256": "0cf79837266ae8272047dc1fcc3ab82ba7311138a1615ae1ceebec2db15ae95f"
+  },
+  "melody": {
+    "file": "product-melody.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/11369460.png",
+    "sha256": "e6f778a1e3fef8fe0669fb2666c8ef42ebb7764487e2046e8d5b719310d25f78"
+  },
+  "oaknano": {
+    "file": "product-oaknano.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174191014.png",
+    "sha256": "4bde65d12f67cf21b54e0712d30130e55a13ebae74be1d5f0a0d931cb0a54be8"
+  },
+  "q11": {
+    "file": "product-q11.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/7221223.png",
+    "sha256": "955a4ff9cdb59f47b0930f15d645a3edb0e9a16dfff3f244a0348187a4bb2853"
+  },
+  "q15": {
+    "file": "product-q15.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/8410511.png",
+    "sha256": "5e01b8ab5ab930208028424448fddcad20f81597947e7d390b797d132f617e8d"
+  },
+  "q5": {
+    "file": "product-q5.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5253774.png",
+    "sha256": "3f52608268c719af0c0300dc9d982e1cbd864d4aba8b001de9b75de4dcaba8e6"
+  },
+  "q5s": {
+    "file": "product-q5s.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5253775.png",
+    "sha256": "9a6bee4748a5c3e1471d2694134fd370c32376705c62b3fa1234f8ac3bb2e088"
+  },
+  "q5stc": {
+    "file": "product-q5stc.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5253775.png",
+    "sha256": "9a6bee4748a5c3e1471d2694134fd370c32376705c62b3fa1234f8ac3bb2e088"
+  },
+  "q7": {
+    "file": "product-q7.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/6775497.png",
+    "sha256": "c0d4a66c5e28f77f4a03cc7d8c2f8d79d2df3104814223c2ec177d44caa4edec"
+  },
+  "qx11": {
+    "file": "product-qx11.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/174334439.png",
+    "sha256": "227cf3f20d380f2f58881b4a02d55453fb813c94324406de96380fe176235957"
+  },
+  "qx13": {
+    "file": "product-qx13.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/11268749.png",
+    "sha256": "0273d1fc357344c8490a8ca0f1236b6beffef9e23c65a0615f15a9f88a120d8b"
+  },
+  "retronano": {
+    "file": "product-retronano.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/10338756.png",
+    "sha256": "63f946d78306793bb806a0553c6d9220db44e1495f996bd29f52b60484406372"
+  },
+  "sa1": {
+    "file": "product-sa1.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/10559171.png",
+    "sha256": "7f18779fcad2cb0258d61c5b0645b9368a86fb4e03d3fc3fe1b1ae3d3c645a23"
+  },
+  "sp3bt": {
+    "file": "product-sp3bt.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/7646639.png",
+    "sha256": "f83d6883154e9f7d4215cdc92a66df11e440e115d5524dd7cc608b0c2b8f9cb0"
+  },
+  "sp5": {
+    "file": "product-sp5.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/11511024.png",
+    "sha256": "7e07e1c8bb30546804f1523a659360135e081aefdec06f6a65a10b5b8a274ed0"
+  },
+  "tinya": {
+    "file": "img_tiny_a.png",
+    "source": "res/OC.png",
+    "sha256": "5311e42b7f8fc1b0031613fe90d2b00305d83c5626ad70bd0f06c8a7ba9657e7"
+  },
+  "tinyb": {
+    "file": "img_tiny_b.png",
+    "source": "res/b-.png",
+    "sha256": "89bc81b911068ce8c372bdb253e5d37140af9d298b3e9e962bf69c50e1da0973"
+  },
+  "utws3": {
+    "file": "product-utws3.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5250648.png",
+    "sha256": "ef4709ac55ab27c6bd834ef4b927cfb1bd7677b6c3de0103d5cf6fb0465d198d"
+  },
+  "utws5": {
+    "file": "product-utws5.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5250649.png",
+    "sha256": "bb37b77c8e891043d6678c0f468bb85a4966c8a5487ed88b37ab265e7ea4e943"
+  },
+  "utws52025": {
+    "file": "product-utws52025.webp",
+    "source": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/10590595.png",
+    "sha256": "00216a18ffa7ac855dc4ae4145af11dbfb6b7445aaec6c0ac5e2a3e8fc0d4b44"
+  }
+}

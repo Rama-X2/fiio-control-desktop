@@ -1,0 +1,147 @@
+[
+  {
+    "file": "img_adapter_br13.png",
+    "sha256": "cfee85c2595e9aa000e8ed0df505fb7fbb0e4262e5f1d8a7d86398c305c1877a",
+    "apkPath": "assets/flutter_assets/images/img_adapter_br13.png"
+  },
+  {
+    "file": "img_adapter_bt11.png",
+    "sha256": "493dbc1fc2b25d16412f95bf21bfed105f363ce86feb7e888198147f886bcf47",
+    "apkPath": "assets/flutter_assets/images/img_adapter_bt11.png"
+  },
+  {
+    "file": "img_adapter_bta30.png",
+    "sha256": "d435d0b3cdfe218bb2b6692afc3a4c93b4f81beabe0633fb504e075290f3d9be",
+    "apkPath": "assets/flutter_assets/images/img_adapter_bta30.png"
+  },
+  {
+    "file": "img_adapter_btr15.png",
+    "sha256": "ec6a6039af9204b38d3ab1375460cbb1366b7c2d4929fd45dc922f9e4f028ffd",
+    "apkPath": "assets/flutter_assets/images/img_adapter_btr15.png"
+  },
+  {
+    "file": "img_adapter_btr3.png",
+    "sha256": "9451830623f8d23b012e4a1b25b022c93f165693d28fac572e1c67c96299e6b0",
+    "apkPath": "assets/flutter_assets/images/img_adapter_btr3.png"
+  },
+  {
+    "file": "img_adapter_btr5.png",
+    "sha256": "4097ebb810982a2a3ed25c4ca28652f0ad13b92a94dbe64fa944a536447c0836",
+    "apkPath": "assets/flutter_assets/images/img_adapter_btr5.png"
+  },
+  {
+    "file": "img_adapter_btr7.png",
+    "sha256": "776124deb53cf79f69c48f462aed597fec881efa23b2ebd73be15a6c7bbfe1f6",
+    "apkPath": "assets/flutter_assets/images/img_adapter_btr7.png"
+  },
+  {
+    "file": "img_adapter_eh3.png",
+    "sha256": "43d6f1ba2cbce64b2a52f75b8946ff24db2e18ea21add89a780cdb2ae3ca86fe",
+    "apkPath": "assets/flutter_assets/images/img_adapter_eh3.png"
+  },
+  {
+    "file": "img_adapter_fw5.png",
+    "sha256": "83702014e6603b748329c7ff1b91600cc966ba1db297c9b7299c7b8691514ff5",
+    "apkPath": "res/mE.png"
+  },
+  {
+    "file": "img_adapter_k19.png",
+    "sha256": "b8dafcb000dcc448070a70a2111056c034a0b0a8dd1b97cfa8b11d1a424cd4e9",
+    "apkPath": "assets/flutter_assets/images/img_adapter_k19.png"
+  },
+  {
+    "file": "img_adapter_k7.png",
+    "sha256": "29f8851aaee42fa8e8f31fa44f0d4a28d7de77712ec2232f66b0045f5a059f0f",
+    "apkPath": "res/4s.png"
+  },
+  {
+    "file": "img_adapter_k9.png",
+    "sha256": "1b3480fe142aca1875f0012445b5ee0dbd7642983bccc61da0bed9d4de35b6fb",
+    "apkPath": "assets/flutter_assets/images/img_adapter_k9.png"
+  },
+  {
+    "file": "img_adapter_k9_pro.png",
+    "sha256": "098214e8965b35a7787eb638a35c06a1bcad2759156d4acd0f20ac8592294957",
+    "apkPath": "assets/flutter_assets/images/img_adapter_k9_pro.png"
+  },
+  {
+    "file": "img_adapter_ka1.png",
+    "sha256": "427a1cfc6e29dba059a373729539023496d29e0dbb8667f581b53ca7a77d495d",
+    "apkPath": "assets/flutter_assets/images/img_adapter_ka1.png"
+  },
+  {
+    "file": "img_adapter_ka2.png",
+    "sha256": "aeeab8511ba72ce22b1a464b7f18456097897b5c2c7d545376a8bd4d1c63d4d2",
+    "apkPath": "assets/flutter_assets/images/img_adapter_ka2.png"
+  },
+  {
+    "file": "img_adapter_ka3.png",
+    "sha256": "98434582ed3ee7a412ac5484cc524d09956dfaf71de0979f2d905d3cf13cb4d0",
+    "apkPath": "assets/flutter_assets/images/img_adapter_ka3.png"
+  },
+  {
+    "file": "img_adapter_lcbt1.png",
+    "sha256": "843ec87c36b74e302757ba8d67fb604b7c5ecbb67cf55a38bd01eeb430440d48",
+    "apkPath": "assets/flutter_assets/images/img_adapter_lcbt1.png"
+  },
+  {
+    "file": "img_adapter_lcbt2.png",
+    "sha256": "062d3e5f64d329c123998bc9b31e763a600cbb2b398146755c080d88d41ee749",
+    "apkPath": "assets/flutter_assets/images/img_adapter_lcbt2.png"
+  },
+  {
+    "file": "img_adapter_q11.png",
+    "sha256": "da402fa33e3e0ce490bdfca3988d0bc9014a4877f93c66aaca5cf7b58fcfdf4b",
+    "apkPath": "res/MX.png"
+  },
+  {
+    "file": "img_adapter_q15.png",
+    "sha256": "468154ff32b2667589ea7848b06a09c016b1024fdedc5e9cf0cbee0d7e7aef74",
+    "apkPath": "res/rj.png"
+  },
+  {
+    "file": "img_adapter_q5.png",
+    "sha256": "73576fc642ee99bf1fe4d8ee33b22aa19236d8faa395c80fc444013f47672c73",
+    "apkPath": "assets/flutter_assets/images/img_adapter_q5.png"
+  },
+  {
+    "file": "img_adapter_q5s.png",
+    "sha256": "f663c8d9cec4bfd2c5f07c2f82146c053f51087b89db3843838ab076e5b9aca9",
+    "apkPath": "assets/flutter_assets/images/img_adapter_q5s.png"
+  },
+  {
+    "file": "img_adapter_q7.png",
+    "sha256": "9ac19bf6498f98fa9693c680c9d74790ca04af3a018b071bade9815362bfab52",
+    "apkPath": "res/vL.png"
+  },
+  {
+    "file": "img_adapter_sp3.png",
+    "sha256": "733127fbc47c41bddb90114b6c584ee123426e1708821ed664de26b648375ec7",
+    "apkPath": "res/CT.png"
+  },
+  {
+    "file": "img_adapter_utws3.png",
+    "sha256": "5f34137631ce38b26da0b8d8d65da1aabb374a880f6f54c3fb77666dd5bbc299",
+    "apkPath": "assets/flutter_assets/images/img_adapter_utws3.png"
+  },
+  {
+    "file": "img_adapter_utws5.png",
+    "sha256": "e85a4cef758a9569d905e49ce676864d7a31958f6ad0cbd59f2d3451f9730181",
+    "apkPath": "assets/flutter_assets/images/img_adapter_utws5.png"
+  },
+  {
+    "file": "img_adapter_ka13.png",
+    "sha256": "1c0439c8b82c1ef199877ad5633c4dd5b700cdecebacc88deee1f6656a641c6d",
+    "apkPath": "res/sF.png"
+  },
+  {
+    "file": "img_adapter_ka5.png",
+    "sha256": "9c4234b3ffb2859905fb1fd9b1488082f14488b95ec3bae4f28623debe859a80",
+    "apkPath": "res/31.png"
+  },
+  {
+    "file": "img_ja11_state.png",
+    "sha256": "b8a8e1c4411b225853870dd4fcefaae49d18fd2cfcb03e7bb2838a4885c196f4",
+    "apkPath": "res/Ii.png"
+  }
+]
